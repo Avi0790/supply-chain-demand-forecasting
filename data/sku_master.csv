@@ -1,0 +1,2501 @@
+sku,category,warehouse,unit_cost_usd,lead_time_weeks
+SKU-00001,Cleaning,"Memphis, TN",42.71,2
+SKU-00002,Heating & Cooling,"Columbus, OH",9.78,4
+SKU-00003,Outdoor & Garden,"Dallas, TX",11.41,2
+SKU-00004,Kitchen,"Memphis, TN",3.57,2
+SKU-00005,Holiday Decor,"Memphis, TN",31.46,3
+SKU-00006,Office Supplies,"Reno, NV",38.5,3
+SKU-00007,Outdoor & Garden,"Dallas, TX",11.73,2
+SKU-00008,Holiday Decor,"Columbus, OH",14.12,1
+SKU-00009,Kitchen,"Dallas, TX",16.91,2
+SKU-00010,Holiday Decor,"Memphis, TN",71.68,2
+SKU-00011,Cleaning,"Dallas, TX",41.5,3
+SKU-00012,Cleaning,"Reno, NV",50.0,4
+SKU-00013,Kitchen,"Reno, NV",17.85,2
+SKU-00014,Electronics,"Columbus, OH",14.07,4
+SKU-00015,Cleaning,"Columbus, OH",48.46,2
+SKU-00016,Heating & Cooling,"Dallas, TX",5.33,3
+SKU-00017,Electronics,"Reno, NV",30.27,2
+SKU-00018,Kitchen,"Columbus, OH",7.1,1
+SKU-00019,Outdoor & Garden,"Columbus, OH",37.64,1
+SKU-00020,Holiday Decor,"Columbus, OH",30.15,1
+SKU-00021,Heating & Cooling,"Columbus, OH",9.86,1
+SKU-00022,Electronics,"Reno, NV",23.92,4
+SKU-00023,Cleaning,"Columbus, OH",8.11,1
+SKU-00024,Electronics,"Columbus, OH",8.67,3
+SKU-00025,Heating & Cooling,"Dallas, TX",14.63,3
+SKU-00026,Kitchen,"Dallas, TX",10.9,2
+SKU-00027,Kitchen,"Memphis, TN",44.19,2
+SKU-00028,Cleaning,"Dallas, TX",106.38,3
+SKU-00029,Outdoor & Garden,"Columbus, OH",20.1,2
+SKU-00030,Office Supplies,"Memphis, TN",19.96,2
+SKU-00031,Kitchen,"Reno, NV",36.34,1
+SKU-00032,Cleaning,"Dallas, TX",15.49,1
+SKU-00033,Kitchen,"Reno, NV",28.66,2
+SKU-00034,Office Supplies,"Reno, NV",4.43,2
+SKU-00035,Office Supplies,"Memphis, TN",11.45,3
+SKU-00036,Holiday Decor,"Dallas, TX",5.8,3
+SKU-00037,Heating & Cooling,"Memphis, TN",4.32,2
+SKU-00038,Heating & Cooling,"Reno, NV",42.57,3
+SKU-00039,Heating & Cooling,"Dallas, TX",15.62,3
+SKU-00040,Heating & Cooling,"Dallas, TX",69.73,3
+SKU-00041,Cleaning,"Reno, NV",66.27,4
+SKU-00042,Office Supplies,"Columbus, OH",18.89,2
+SKU-00043,Outdoor & Garden,"Memphis, TN",14.24,2
+SKU-00044,Office Supplies,"Memphis, TN",10.86,2
+SKU-00045,Heating & Cooling,"Memphis, TN",2.82,1
+SKU-00046,Kitchen,"Memphis, TN",12.95,3
+SKU-00047,Cleaning,"Dallas, TX",15.94,1
+SKU-00048,Outdoor & Garden,"Dallas, TX",11.58,1
+SKU-00049,Office Supplies,"Dallas, TX",9.12,3
+SKU-00050,Office Supplies,"Reno, NV",18.5,4
+SKU-00051,Electronics,"Columbus, OH",14.74,3
+SKU-00052,Holiday Decor,"Columbus, OH",22.09,3
+SKU-00053,Heating & Cooling,"Memphis, TN",8.99,2
+SKU-00054,Heating & Cooling,"Memphis, TN",89.07,2
+SKU-00055,Office Supplies,"Dallas, TX",30.5,2
+SKU-00056,Kitchen,"Dallas, TX",17.39,1
+SKU-00057,Holiday Decor,"Columbus, OH",10.57,1
+SKU-00058,Office Supplies,"Memphis, TN",9.11,2
+SKU-00059,Kitchen,"Memphis, TN",37.12,3
+SKU-00060,Holiday Decor,"Columbus, OH",14.24,1
+SKU-00061,Electronics,"Memphis, TN",20.55,2
+SKU-00062,Heating & Cooling,"Reno, NV",27.48,4
+SKU-00063,Electronics,"Memphis, TN",12.79,4
+SKU-00064,Electronics,"Columbus, OH",24.23,1
+SKU-00065,Electronics,"Dallas, TX",4.47,3
+SKU-00066,Cleaning,"Reno, NV",9.14,3
+SKU-00067,Office Supplies,"Reno, NV",4.21,1
+SKU-00068,Kitchen,"Dallas, TX",14.22,2
+SKU-00069,Heating & Cooling,"Columbus, OH",14.04,3
+SKU-00070,Holiday Decor,"Reno, NV",80.09,3
+SKU-00071,Office Supplies,"Dallas, TX",10.51,3
+SKU-00072,Electronics,"Dallas, TX",22.04,2
+SKU-00073,Cleaning,"Dallas, TX",27.35,1
+SKU-00074,Office Supplies,"Columbus, OH",59.71,4
+SKU-00075,Kitchen,"Reno, NV",28.14,2
+SKU-00076,Office Supplies,"Dallas, TX",35.44,3
+SKU-00077,Holiday Decor,"Dallas, TX",81.72,4
+SKU-00078,Electronics,"Columbus, OH",5.13,2
+SKU-00079,Outdoor & Garden,"Dallas, TX",12.3,2
+SKU-00080,Holiday Decor,"Memphis, TN",14.43,2
+SKU-00081,Holiday Decor,"Memphis, TN",18.48,1
+SKU-00082,Kitchen,"Dallas, TX",11.75,1
+SKU-00083,Holiday Decor,"Columbus, OH",45.68,3
+SKU-00084,Holiday Decor,"Dallas, TX",11.87,1
+SKU-00085,Outdoor & Garden,"Columbus, OH",11.56,2
+SKU-00086,Heating & Cooling,"Dallas, TX",28.1,2
+SKU-00087,Outdoor & Garden,"Dallas, TX",10.76,4
+SKU-00088,Kitchen,"Memphis, TN",8.4,2
+SKU-00089,Holiday Decor,"Dallas, TX",6.85,3
+SKU-00090,Heating & Cooling,"Columbus, OH",17.4,3
+SKU-00091,Office Supplies,"Columbus, OH",43.55,2
+SKU-00092,Office Supplies,"Columbus, OH",36.44,3
+SKU-00093,Office Supplies,"Dallas, TX",27.63,1
+SKU-00094,Kitchen,"Memphis, TN",21.19,1
+SKU-00095,Kitchen,"Reno, NV",12.37,4
+SKU-00096,Heating & Cooling,"Reno, NV",17.87,2
+SKU-00097,Heating & Cooling,"Reno, NV",7.26,2
+SKU-00098,Cleaning,"Columbus, OH",21.85,1
+SKU-00099,Electronics,"Reno, NV",42.82,2
+SKU-00100,Office Supplies,"Reno, NV",5.27,4
+SKU-00101,Office Supplies,"Dallas, TX",55.25,4
+SKU-00102,Kitchen,"Reno, NV",3.44,3
+SKU-00103,Outdoor & Garden,"Columbus, OH",10.37,2
+SKU-00104,Holiday Decor,"Reno, NV",8.14,4
+SKU-00105,Holiday Decor,"Reno, NV",10.84,3
+SKU-00106,Holiday Decor,"Reno, NV",14.47,1
+SKU-00107,Cleaning,"Reno, NV",52.28,3
+SKU-00108,Office Supplies,"Reno, NV",8.6,2
+SKU-00109,Cleaning,"Columbus, OH",9.18,1
+SKU-00110,Office Supplies,"Reno, NV",10.6,2
+SKU-00111,Outdoor & Garden,"Reno, NV",12.33,2
+SKU-00112,Kitchen,"Reno, NV",11.48,2
+SKU-00113,Cleaning,"Columbus, OH",6.6,4
+SKU-00114,Kitchen,"Dallas, TX",23.41,2
+SKU-00115,Electronics,"Memphis, TN",17.18,2
+SKU-00116,Holiday Decor,"Memphis, TN",42.2,3
+SKU-00117,Cleaning,"Columbus, OH",51.21,2
+SKU-00118,Outdoor & Garden,"Reno, NV",5.5,2
+SKU-00119,Outdoor & Garden,"Columbus, OH",67.15,1
+SKU-00120,Cleaning,"Dallas, TX",28.76,3
+SKU-00121,Electronics,"Memphis, TN",52.61,3
+SKU-00122,Office Supplies,"Reno, NV",17.76,2
+SKU-00123,Cleaning,"Memphis, TN",32.07,2
+SKU-00124,Holiday Decor,"Reno, NV",29.99,2
+SKU-00125,Cleaning,"Memphis, TN",56.0,3
+SKU-00126,Office Supplies,"Columbus, OH",11.76,3
+SKU-00127,Holiday Decor,"Reno, NV",11.84,3
+SKU-00128,Outdoor & Garden,"Dallas, TX",15.68,2
+SKU-00129,Heating & Cooling,"Memphis, TN",56.63,3
+SKU-00130,Electronics,"Columbus, OH",65.14,2
+SKU-00131,Office Supplies,"Reno, NV",7.9,3
+SKU-00132,Electronics,"Reno, NV",29.63,2
+SKU-00133,Holiday Decor,"Dallas, TX",18.89,2
+SKU-00134,Outdoor & Garden,"Memphis, TN",16.08,2
+SKU-00135,Heating & Cooling,"Memphis, TN",29.85,2
+SKU-00136,Holiday Decor,"Reno, NV",86.04,2
+SKU-00137,Kitchen,"Columbus, OH",31.26,4
+SKU-00138,Cleaning,"Columbus, OH",13.57,2
+SKU-00139,Cleaning,"Reno, NV",11.85,3
+SKU-00140,Holiday Decor,"Reno, NV",29.4,3
+SKU-00141,Holiday Decor,"Dallas, TX",24.25,3
+SKU-00142,Office Supplies,"Dallas, TX",48.81,3
+SKU-00143,Kitchen,"Columbus, OH",60.49,3
+SKU-00144,Holiday Decor,"Reno, NV",24.24,3
+SKU-00145,Heating & Cooling,"Reno, NV",32.31,2
+SKU-00146,Cleaning,"Memphis, TN",75.81,1
+SKU-00147,Office Supplies,"Reno, NV",56.28,2
+SKU-00148,Electronics,"Columbus, OH",9.7,2
+SKU-00149,Electronics,"Reno, NV",6.36,4
+SKU-00150,Electronics,"Reno, NV",6.7,2
+SKU-00151,Electronics,"Memphis, TN",4.9,3
+SKU-00152,Kitchen,"Columbus, OH",27.23,2
+SKU-00153,Holiday Decor,"Memphis, TN",7.32,4
+SKU-00154,Heating & Cooling,"Memphis, TN",34.42,4
+SKU-00155,Outdoor & Garden,"Dallas, TX",10.34,2
+SKU-00156,Electronics,"Reno, NV",42.77,4
+SKU-00157,Heating & Cooling,"Columbus, OH",33.0,2
+SKU-00158,Outdoor & Garden,"Columbus, OH",22.57,1
+SKU-00159,Outdoor & Garden,"Memphis, TN",28.52,4
+SKU-00160,Holiday Decor,"Dallas, TX",7.07,2
+SKU-00161,Electronics,"Memphis, TN",2.75,2
+SKU-00162,Heating & Cooling,"Reno, NV",12.63,4
+SKU-00163,Outdoor & Garden,"Dallas, TX",27.87,2
+SKU-00164,Kitchen,"Reno, NV",6.85,2
+SKU-00165,Outdoor & Garden,"Memphis, TN",32.79,2
+SKU-00166,Office Supplies,"Reno, NV",31.36,2
+SKU-00167,Outdoor & Garden,"Columbus, OH",21.35,3
+SKU-00168,Outdoor & Garden,"Columbus, OH",23.89,2
+SKU-00169,Holiday Decor,"Columbus, OH",17.99,2
+SKU-00170,Outdoor & Garden,"Memphis, TN",21.71,3
+SKU-00171,Cleaning,"Dallas, TX",7.0,4
+SKU-00172,Kitchen,"Columbus, OH",44.94,4
+SKU-00173,Electronics,"Reno, NV",25.42,2
+SKU-00174,Office Supplies,"Columbus, OH",29.7,2
+SKU-00175,Office Supplies,"Columbus, OH",10.58,2
+SKU-00176,Kitchen,"Columbus, OH",5.86,3
+SKU-00177,Office Supplies,"Dallas, TX",51.67,3
+SKU-00178,Office Supplies,"Memphis, TN",5.92,1
+SKU-00179,Kitchen,"Reno, NV",14.75,4
+SKU-00180,Electronics,"Dallas, TX",17.6,2
+SKU-00181,Holiday Decor,"Dallas, TX",23.5,2
+SKU-00182,Electronics,"Dallas, TX",25.0,3
+SKU-00183,Heating & Cooling,"Columbus, OH",18.96,2
+SKU-00184,Heating & Cooling,"Memphis, TN",6.12,3
+SKU-00185,Heating & Cooling,"Dallas, TX",15.43,3
+SKU-00186,Electronics,"Dallas, TX",17.9,3
+SKU-00187,Heating & Cooling,"Columbus, OH",29.59,3
+SKU-00188,Cleaning,"Dallas, TX",23.29,4
+SKU-00189,Kitchen,"Memphis, TN",47.76,2
+SKU-00190,Kitchen,"Columbus, OH",37.73,2
+SKU-00191,Outdoor & Garden,"Reno, NV",6.93,2
+SKU-00192,Kitchen,"Columbus, OH",20.32,3
+SKU-00193,Outdoor & Garden,"Columbus, OH",27.43,3
+SKU-00194,Office Supplies,"Dallas, TX",12.84,2
+SKU-00195,Cleaning,"Columbus, OH",64.55,3
+SKU-00196,Electronics,"Memphis, TN",12.41,2
+SKU-00197,Electronics,"Columbus, OH",6.85,4
+SKU-00198,Heating & Cooling,"Memphis, TN",4.66,2
+SKU-00199,Cleaning,"Reno, NV",13.27,2
+SKU-00200,Kitchen,"Dallas, TX",13.33,2
+SKU-00201,Cleaning,"Memphis, TN",14.3,2
+SKU-00202,Cleaning,"Memphis, TN",3.3,2
+SKU-00203,Office Supplies,"Memphis, TN",19.57,3
+SKU-00204,Outdoor & Garden,"Dallas, TX",48.77,2
+SKU-00205,Cleaning,"Memphis, TN",11.62,2
+SKU-00206,Kitchen,"Dallas, TX",31.62,1
+SKU-00207,Outdoor & Garden,"Memphis, TN",11.91,3
+SKU-00208,Holiday Decor,"Memphis, TN",10.14,4
+SKU-00209,Heating & Cooling,"Reno, NV",57.68,3
+SKU-00210,Cleaning,"Dallas, TX",35.19,3
+SKU-00211,Holiday Decor,"Reno, NV",40.17,2
+SKU-00212,Outdoor & Garden,"Reno, NV",128.48,4
+SKU-00213,Heating & Cooling,"Memphis, TN",19.94,1
+SKU-00214,Kitchen,"Dallas, TX",19.69,4
+SKU-00215,Kitchen,"Memphis, TN",22.42,3
+SKU-00216,Cleaning,"Dallas, TX",63.33,4
+SKU-00217,Holiday Decor,"Dallas, TX",42.77,2
+SKU-00218,Kitchen,"Reno, NV",9.84,1
+SKU-00219,Electronics,"Dallas, TX",10.4,3
+SKU-00220,Holiday Decor,"Reno, NV",27.1,1
+SKU-00221,Outdoor & Garden,"Columbus, OH",30.12,3
+SKU-00222,Kitchen,"Columbus, OH",29.24,2
+SKU-00223,Kitchen,"Dallas, TX",31.18,1
+SKU-00224,Holiday Decor,"Columbus, OH",17.24,2
+SKU-00225,Office Supplies,"Memphis, TN",32.9,1
+SKU-00226,Kitchen,"Memphis, TN",33.64,2
+SKU-00227,Cleaning,"Columbus, OH",9.82,2
+SKU-00228,Outdoor & Garden,"Reno, NV",7.34,2
+SKU-00229,Office Supplies,"Memphis, TN",24.28,1
+SKU-00230,Heating & Cooling,"Columbus, OH",14.48,3
+SKU-00231,Holiday Decor,"Memphis, TN",6.35,3
+SKU-00232,Outdoor & Garden,"Reno, NV",37.32,2
+SKU-00233,Holiday Decor,"Memphis, TN",28.15,2
+SKU-00234,Outdoor & Garden,"Memphis, TN",61.3,3
+SKU-00235,Electronics,"Reno, NV",19.24,4
+SKU-00236,Office Supplies,"Memphis, TN",21.34,3
+SKU-00237,Holiday Decor,"Memphis, TN",6.33,2
+SKU-00238,Heating & Cooling,"Reno, NV",62.09,4
+SKU-00239,Electronics,"Memphis, TN",32.89,3
+SKU-00240,Office Supplies,"Dallas, TX",41.05,2
+SKU-00241,Electronics,"Reno, NV",16.42,3
+SKU-00242,Kitchen,"Reno, NV",19.12,3
+SKU-00243,Electronics,"Memphis, TN",26.05,4
+SKU-00244,Electronics,"Reno, NV",10.92,2
+SKU-00245,Cleaning,"Reno, NV",10.74,2
+SKU-00246,Holiday Decor,"Memphis, TN",98.87,1
+SKU-00247,Cleaning,"Columbus, OH",26.29,2
+SKU-00248,Holiday Decor,"Columbus, OH",11.49,2
+SKU-00249,Electronics,"Dallas, TX",6.38,3
+SKU-00250,Holiday Decor,"Dallas, TX",7.77,4
+SKU-00251,Outdoor & Garden,"Dallas, TX",25.91,3
+SKU-00252,Outdoor & Garden,"Reno, NV",9.25,1
+SKU-00253,Office Supplies,"Memphis, TN",8.36,3
+SKU-00254,Kitchen,"Columbus, OH",16.81,3
+SKU-00255,Holiday Decor,"Columbus, OH",26.5,2
+SKU-00256,Cleaning,"Columbus, OH",55.52,2
+SKU-00257,Heating & Cooling,"Columbus, OH",10.3,2
+SKU-00258,Office Supplies,"Dallas, TX",11.36,2
+SKU-00259,Holiday Decor,"Dallas, TX",26.67,2
+SKU-00260,Office Supplies,"Memphis, TN",13.45,3
+SKU-00261,Heating & Cooling,"Dallas, TX",38.78,1
+SKU-00262,Electronics,"Dallas, TX",13.64,4
+SKU-00263,Electronics,"Reno, NV",6.84,3
+SKU-00264,Kitchen,"Columbus, OH",11.2,4
+SKU-00265,Office Supplies,"Dallas, TX",5.71,2
+SKU-00266,Cleaning,"Reno, NV",12.95,3
+SKU-00267,Office Supplies,"Columbus, OH",29.08,3
+SKU-00268,Electronics,"Dallas, TX",20.63,2
+SKU-00269,Outdoor & Garden,"Columbus, OH",18.01,4
+SKU-00270,Heating & Cooling,"Dallas, TX",7.11,1
+SKU-00271,Office Supplies,"Reno, NV",10.76,3
+SKU-00272,Kitchen,"Reno, NV",14.49,2
+SKU-00273,Kitchen,"Memphis, TN",24.08,4
+SKU-00274,Cleaning,"Dallas, TX",149.26,2
+SKU-00275,Electronics,"Dallas, TX",11.4,3
+SKU-00276,Cleaning,"Columbus, OH",41.94,2
+SKU-00277,Electronics,"Columbus, OH",7.83,2
+SKU-00278,Holiday Decor,"Reno, NV",8.6,3
+SKU-00279,Kitchen,"Memphis, TN",4.06,2
+SKU-00280,Kitchen,"Columbus, OH",10.52,2
+SKU-00281,Kitchen,"Reno, NV",45.33,2
+SKU-00282,Kitchen,"Memphis, TN",19.29,3
+SKU-00283,Office Supplies,"Columbus, OH",52.09,3
+SKU-00284,Holiday Decor,"Columbus, OH",13.16,1
+SKU-00285,Outdoor & Garden,"Memphis, TN",46.03,4
+SKU-00286,Outdoor & Garden,"Memphis, TN",12.57,2
+SKU-00287,Outdoor & Garden,"Memphis, TN",39.85,1
+SKU-00288,Holiday Decor,"Dallas, TX",72.45,3
+SKU-00289,Holiday Decor,"Columbus, OH",16.32,3
+SKU-00290,Electronics,"Reno, NV",6.65,1
+SKU-00291,Heating & Cooling,"Columbus, OH",85.2,3
+SKU-00292,Heating & Cooling,"Columbus, OH",9.77,2
+SKU-00293,Outdoor & Garden,"Dallas, TX",12.46,2
+SKU-00294,Outdoor & Garden,"Memphis, TN",15.28,3
+SKU-00295,Kitchen,"Columbus, OH",40.72,2
+SKU-00296,Holiday Decor,"Columbus, OH",34.0,3
+SKU-00297,Kitchen,"Reno, NV",33.09,4
+SKU-00298,Outdoor & Garden,"Columbus, OH",15.74,1
+SKU-00299,Cleaning,"Reno, NV",16.79,2
+SKU-00300,Heating & Cooling,"Reno, NV",37.84,3
+SKU-00301,Outdoor & Garden,"Reno, NV",74.39,3
+SKU-00302,Electronics,"Columbus, OH",7.23,1
+SKU-00303,Holiday Decor,"Memphis, TN",53.58,2
+SKU-00304,Holiday Decor,"Reno, NV",42.62,2
+SKU-00305,Outdoor & Garden,"Columbus, OH",33.48,4
+SKU-00306,Kitchen,"Columbus, OH",11.32,3
+SKU-00307,Heating & Cooling,"Dallas, TX",21.45,4
+SKU-00308,Heating & Cooling,"Memphis, TN",27.09,2
+SKU-00309,Kitchen,"Reno, NV",11.91,3
+SKU-00310,Kitchen,"Dallas, TX",51.2,4
+SKU-00311,Heating & Cooling,"Columbus, OH",13.69,2
+SKU-00312,Outdoor & Garden,"Memphis, TN",68.39,4
+SKU-00313,Heating & Cooling,"Reno, NV",6.04,2
+SKU-00314,Cleaning,"Dallas, TX",6.67,2
+SKU-00315,Heating & Cooling,"Memphis, TN",4.39,2
+SKU-00316,Holiday Decor,"Dallas, TX",35.41,1
+SKU-00317,Outdoor & Garden,"Memphis, TN",9.7,2
+SKU-00318,Heating & Cooling,"Dallas, TX",10.37,3
+SKU-00319,Kitchen,"Columbus, OH",41.5,3
+SKU-00320,Cleaning,"Dallas, TX",80.29,3
+SKU-00321,Electronics,"Memphis, TN",10.94,1
+SKU-00322,Office Supplies,"Memphis, TN",59.59,3
+SKU-00323,Heating & Cooling,"Memphis, TN",30.79,3
+SKU-00324,Office Supplies,"Reno, NV",19.75,3
+SKU-00325,Heating & Cooling,"Columbus, OH",7.65,1
+SKU-00326,Heating & Cooling,"Memphis, TN",6.45,2
+SKU-00327,Office Supplies,"Dallas, TX",20.96,2
+SKU-00328,Cleaning,"Dallas, TX",22.17,1
+SKU-00329,Heating & Cooling,"Columbus, OH",11.45,3
+SKU-00330,Holiday Decor,"Columbus, OH",9.0,3
+SKU-00331,Outdoor & Garden,"Columbus, OH",6.94,3
+SKU-00332,Outdoor & Garden,"Memphis, TN",26.47,4
+SKU-00333,Office Supplies,"Memphis, TN",34.19,2
+SKU-00334,Electronics,"Dallas, TX",35.44,1
+SKU-00335,Kitchen,"Dallas, TX",32.57,2
+SKU-00336,Outdoor & Garden,"Dallas, TX",12.89,4
+SKU-00337,Kitchen,"Reno, NV",71.72,4
+SKU-00338,Outdoor & Garden,"Reno, NV",8.89,2
+SKU-00339,Kitchen,"Reno, NV",31.43,2
+SKU-00340,Office Supplies,"Memphis, TN",14.44,2
+SKU-00341,Holiday Decor,"Memphis, TN",8.15,3
+SKU-00342,Heating & Cooling,"Memphis, TN",11.87,3
+SKU-00343,Heating & Cooling,"Dallas, TX",30.85,2
+SKU-00344,Holiday Decor,"Dallas, TX",47.61,2
+SKU-00345,Office Supplies,"Dallas, TX",25.82,2
+SKU-00346,Office Supplies,"Columbus, OH",1.91,4
+SKU-00347,Kitchen,"Memphis, TN",35.92,1
+SKU-00348,Electronics,"Reno, NV",3.64,2
+SKU-00349,Outdoor & Garden,"Memphis, TN",93.3,4
+SKU-00350,Electronics,"Columbus, OH",23.74,3
+SKU-00351,Office Supplies,"Columbus, OH",22.45,1
+SKU-00352,Outdoor & Garden,"Reno, NV",44.6,1
+SKU-00353,Electronics,"Memphis, TN",15.91,4
+SKU-00354,Cleaning,"Columbus, OH",16.24,3
+SKU-00355,Holiday Decor,"Reno, NV",14.71,4
+SKU-00356,Heating & Cooling,"Reno, NV",22.13,3
+SKU-00357,Holiday Decor,"Reno, NV",21.34,1
+SKU-00358,Cleaning,"Reno, NV",23.97,2
+SKU-00359,Electronics,"Memphis, TN",1.39,3
+SKU-00360,Holiday Decor,"Reno, NV",18.51,2
+SKU-00361,Office Supplies,"Dallas, TX",5.56,2
+SKU-00362,Cleaning,"Memphis, TN",177.38,4
+SKU-00363,Heating & Cooling,"Memphis, TN",37.78,3
+SKU-00364,Cleaning,"Reno, NV",42.12,4
+SKU-00365,Heating & Cooling,"Dallas, TX",29.2,2
+SKU-00366,Cleaning,"Columbus, OH",34.18,3
+SKU-00367,Outdoor & Garden,"Columbus, OH",9.72,2
+SKU-00368,Electronics,"Memphis, TN",37.55,3
+SKU-00369,Cleaning,"Reno, NV",39.7,3
+SKU-00370,Heating & Cooling,"Memphis, TN",23.09,2
+SKU-00371,Cleaning,"Memphis, TN",37.16,2
+SKU-00372,Kitchen,"Memphis, TN",46.85,4
+SKU-00373,Office Supplies,"Dallas, TX",20.25,3
+SKU-00374,Cleaning,"Dallas, TX",8.17,2
+SKU-00375,Kitchen,"Reno, NV",38.69,1
+SKU-00376,Outdoor & Garden,"Memphis, TN",68.2,1
+SKU-00377,Heating & Cooling,"Reno, NV",7.7,3
+SKU-00378,Kitchen,"Dallas, TX",51.06,1
+SKU-00379,Holiday Decor,"Reno, NV",24.74,1
+SKU-00380,Holiday Decor,"Memphis, TN",32.9,2
+SKU-00381,Office Supplies,"Dallas, TX",39.59,1
+SKU-00382,Heating & Cooling,"Memphis, TN",8.59,2
+SKU-00383,Electronics,"Dallas, TX",25.4,1
+SKU-00384,Office Supplies,"Memphis, TN",45.59,2
+SKU-00385,Outdoor & Garden,"Dallas, TX",62.98,3
+SKU-00386,Office Supplies,"Memphis, TN",40.49,3
+SKU-00387,Cleaning,"Dallas, TX",9.53,3
+SKU-00388,Kitchen,"Reno, NV",23.7,1
+SKU-00389,Office Supplies,"Memphis, TN",16.49,4
+SKU-00390,Kitchen,"Columbus, OH",21.17,2
+SKU-00391,Outdoor & Garden,"Columbus, OH",49.06,1
+SKU-00392,Office Supplies,"Columbus, OH",6.58,3
+SKU-00393,Holiday Decor,"Memphis, TN",30.6,4
+SKU-00394,Electronics,"Reno, NV",28.79,4
+SKU-00395,Kitchen,"Columbus, OH",9.24,2
+SKU-00396,Heating & Cooling,"Columbus, OH",49.7,1
+SKU-00397,Cleaning,"Memphis, TN",12.58,4
+SKU-00398,Holiday Decor,"Reno, NV",20.86,2
+SKU-00399,Electronics,"Memphis, TN",2.51,3
+SKU-00400,Holiday Decor,"Columbus, OH",49.43,3
+SKU-00401,Cleaning,"Memphis, TN",16.05,3
+SKU-00402,Cleaning,"Dallas, TX",15.62,4
+SKU-00403,Cleaning,"Memphis, TN",65.03,4
+SKU-00404,Kitchen,"Columbus, OH",4.26,4
+SKU-00405,Outdoor & Garden,"Reno, NV",40.46,2
+SKU-00406,Heating & Cooling,"Dallas, TX",47.0,3
+SKU-00407,Electronics,"Reno, NV",4.06,1
+SKU-00408,Cleaning,"Memphis, TN",24.86,4
+SKU-00409,Office Supplies,"Memphis, TN",14.8,3
+SKU-00410,Cleaning,"Memphis, TN",8.63,3
+SKU-00411,Kitchen,"Memphis, TN",7.12,1
+SKU-00412,Cleaning,"Reno, NV",36.04,2
+SKU-00413,Office Supplies,"Columbus, OH",51.63,1
+SKU-00414,Outdoor & Garden,"Dallas, TX",8.15,4
+SKU-00415,Holiday Decor,"Memphis, TN",9.39,3
+SKU-00416,Heating & Cooling,"Reno, NV",39.07,1
+SKU-00417,Electronics,"Dallas, TX",141.77,2
+SKU-00418,Electronics,"Dallas, TX",5.73,1
+SKU-00419,Heating & Cooling,"Dallas, TX",6.19,3
+SKU-00420,Electronics,"Memphis, TN",8.34,3
+SKU-00421,Holiday Decor,"Columbus, OH",8.45,1
+SKU-00422,Heating & Cooling,"Columbus, OH",51.73,2
+SKU-00423,Heating & Cooling,"Reno, NV",8.75,1
+SKU-00424,Office Supplies,"Memphis, TN",124.48,3
+SKU-00425,Heating & Cooling,"Reno, NV",29.41,2
+SKU-00426,Heating & Cooling,"Columbus, OH",46.38,2
+SKU-00427,Kitchen,"Columbus, OH",33.73,1
+SKU-00428,Holiday Decor,"Dallas, TX",8.67,3
+SKU-00429,Kitchen,"Dallas, TX",6.44,4
+SKU-00430,Outdoor & Garden,"Reno, NV",43.81,2
+SKU-00431,Outdoor & Garden,"Dallas, TX",54.9,3
+SKU-00432,Heating & Cooling,"Memphis, TN",28.83,2
+SKU-00433,Holiday Decor,"Dallas, TX",20.32,3
+SKU-00434,Heating & Cooling,"Memphis, TN",22.02,3
+SKU-00435,Holiday Decor,"Memphis, TN",24.37,1
+SKU-00436,Electronics,"Memphis, TN",6.68,1
+SKU-00437,Office Supplies,"Reno, NV",21.36,2
+SKU-00438,Kitchen,"Reno, NV",20.35,3
+SKU-00439,Cleaning,"Dallas, TX",4.7,1
+SKU-00440,Heating & Cooling,"Dallas, TX",2.21,3
+SKU-00441,Heating & Cooling,"Reno, NV",16.41,3
+SKU-00442,Holiday Decor,"Columbus, OH",3.76,3
+SKU-00443,Kitchen,"Dallas, TX",2.92,1
+SKU-00444,Office Supplies,"Dallas, TX",4.85,3
+SKU-00445,Outdoor & Garden,"Reno, NV",23.64,2
+SKU-00446,Kitchen,"Memphis, TN",19.43,3
+SKU-00447,Electronics,"Dallas, TX",21.51,2
+SKU-00448,Office Supplies,"Memphis, TN",81.77,3
+SKU-00449,Electronics,"Columbus, OH",31.01,1
+SKU-00450,Holiday Decor,"Columbus, OH",72.12,2
+SKU-00451,Holiday Decor,"Memphis, TN",23.6,2
+SKU-00452,Holiday Decor,"Dallas, TX",48.76,4
+SKU-00453,Office Supplies,"Memphis, TN",73.72,3
+SKU-00454,Kitchen,"Reno, NV",104.2,4
+SKU-00455,Outdoor & Garden,"Reno, NV",16.82,2
+SKU-00456,Electronics,"Reno, NV",7.45,2
+SKU-00457,Heating & Cooling,"Dallas, TX",21.13,3
+SKU-00458,Office Supplies,"Reno, NV",61.82,3
+SKU-00459,Holiday Decor,"Dallas, TX",74.28,2
+SKU-00460,Electronics,"Memphis, TN",22.37,2
+SKU-00461,Kitchen,"Memphis, TN",27.4,1
+SKU-00462,Outdoor & Garden,"Dallas, TX",75.19,4
+SKU-00463,Outdoor & Garden,"Columbus, OH",23.28,1
+SKU-00464,Heating & Cooling,"Memphis, TN",35.19,4
+SKU-00465,Cleaning,"Reno, NV",43.36,2
+SKU-00466,Electronics,"Reno, NV",16.74,3
+SKU-00467,Office Supplies,"Dallas, TX",9.93,2
+SKU-00468,Office Supplies,"Dallas, TX",155.61,1
+SKU-00469,Kitchen,"Columbus, OH",12.38,3
+SKU-00470,Office Supplies,"Dallas, TX",8.32,3
+SKU-00471,Office Supplies,"Columbus, OH",16.24,2
+SKU-00472,Holiday Decor,"Memphis, TN",22.91,3
+SKU-00473,Office Supplies,"Dallas, TX",25.62,4
+SKU-00474,Holiday Decor,"Memphis, TN",15.34,2
+SKU-00475,Cleaning,"Columbus, OH",30.43,3
+SKU-00476,Kitchen,"Reno, NV",83.38,1
+SKU-00477,Cleaning,"Reno, NV",15.28,2
+SKU-00478,Holiday Decor,"Columbus, OH",20.82,4
+SKU-00479,Holiday Decor,"Memphis, TN",63.97,2
+SKU-00480,Office Supplies,"Dallas, TX",8.72,2
+SKU-00481,Kitchen,"Dallas, TX",7.46,1
+SKU-00482,Cleaning,"Reno, NV",11.28,4
+SKU-00483,Outdoor & Garden,"Dallas, TX",18.31,2
+SKU-00484,Electronics,"Dallas, TX",42.32,1
+SKU-00485,Electronics,"Dallas, TX",5.15,3
+SKU-00486,Electronics,"Reno, NV",11.48,4
+SKU-00487,Heating & Cooling,"Reno, NV",7.95,2
+SKU-00488,Office Supplies,"Reno, NV",5.36,2
+SKU-00489,Office Supplies,"Dallas, TX",6.88,1
+SKU-00490,Outdoor & Garden,"Memphis, TN",37.41,2
+SKU-00491,Holiday Decor,"Columbus, OH",21.84,3
+SKU-00492,Outdoor & Garden,"Dallas, TX",22.89,3
+SKU-00493,Outdoor & Garden,"Reno, NV",33.55,2
+SKU-00494,Office Supplies,"Memphis, TN",28.91,4
+SKU-00495,Holiday Decor,"Columbus, OH",28.7,2
+SKU-00496,Outdoor & Garden,"Dallas, TX",98.36,4
+SKU-00497,Cleaning,"Columbus, OH",35.11,4
+SKU-00498,Outdoor & Garden,"Dallas, TX",2.07,2
+SKU-00499,Heating & Cooling,"Memphis, TN",32.29,2
+SKU-00500,Heating & Cooling,"Reno, NV",45.05,1
+SKU-00501,Office Supplies,"Memphis, TN",30.4,4
+SKU-00502,Electronics,"Memphis, TN",12.17,3
+SKU-00503,Outdoor & Garden,"Columbus, OH",8.5,2
+SKU-00504,Heating & Cooling,"Columbus, OH",20.86,3
+SKU-00505,Holiday Decor,"Columbus, OH",35.4,2
+SKU-00506,Outdoor & Garden,"Dallas, TX",41.53,3
+SKU-00507,Outdoor & Garden,"Dallas, TX",4.31,3
+SKU-00508,Electronics,"Reno, NV",26.58,2
+SKU-00509,Heating & Cooling,"Columbus, OH",58.51,2
+SKU-00510,Kitchen,"Reno, NV",38.21,3
+SKU-00511,Electronics,"Dallas, TX",168.87,4
+SKU-00512,Cleaning,"Memphis, TN",11.21,3
+SKU-00513,Outdoor & Garden,"Columbus, OH",7.29,4
+SKU-00514,Holiday Decor,"Reno, NV",42.03,2
+SKU-00515,Outdoor & Garden,"Columbus, OH",70.68,2
+SKU-00516,Electronics,"Memphis, TN",8.63,3
+SKU-00517,Office Supplies,"Columbus, OH",20.9,3
+SKU-00518,Electronics,"Columbus, OH",24.51,2
+SKU-00519,Holiday Decor,"Memphis, TN",28.53,2
+SKU-00520,Office Supplies,"Memphis, TN",57.44,1
+SKU-00521,Outdoor & Garden,"Columbus, OH",142.67,3
+SKU-00522,Electronics,"Memphis, TN",12.46,1
+SKU-00523,Electronics,"Reno, NV",15.5,3
+SKU-00524,Office Supplies,"Reno, NV",5.74,3
+SKU-00525,Heating & Cooling,"Dallas, TX",38.43,2
+SKU-00526,Office Supplies,"Reno, NV",7.85,2
+SKU-00527,Office Supplies,"Memphis, TN",22.32,2
+SKU-00528,Cleaning,"Dallas, TX",29.54,3
+SKU-00529,Holiday Decor,"Memphis, TN",60.9,3
+SKU-00530,Kitchen,"Memphis, TN",19.24,2
+SKU-00531,Cleaning,"Columbus, OH",13.39,2
+SKU-00532,Heating & Cooling,"Memphis, TN",11.79,3
+SKU-00533,Cleaning,"Memphis, TN",45.5,2
+SKU-00534,Office Supplies,"Dallas, TX",15.07,1
+SKU-00535,Heating & Cooling,"Memphis, TN",21.04,1
+SKU-00536,Outdoor & Garden,"Dallas, TX",37.82,3
+SKU-00537,Electronics,"Dallas, TX",59.07,3
+SKU-00538,Electronics,"Memphis, TN",52.5,2
+SKU-00539,Outdoor & Garden,"Reno, NV",6.23,1
+SKU-00540,Office Supplies,"Dallas, TX",8.11,3
+SKU-00541,Outdoor & Garden,"Dallas, TX",27.04,3
+SKU-00542,Outdoor & Garden,"Memphis, TN",32.39,3
+SKU-00543,Outdoor & Garden,"Dallas, TX",25.23,3
+SKU-00544,Electronics,"Memphis, TN",59.45,3
+SKU-00545,Office Supplies,"Dallas, TX",72.22,1
+SKU-00546,Electronics,"Reno, NV",18.86,2
+SKU-00547,Cleaning,"Memphis, TN",23.33,2
+SKU-00548,Cleaning,"Columbus, OH",49.62,4
+SKU-00549,Outdoor & Garden,"Reno, NV",41.35,2
+SKU-00550,Office Supplies,"Reno, NV",8.72,3
+SKU-00551,Office Supplies,"Memphis, TN",6.85,1
+SKU-00552,Kitchen,"Columbus, OH",4.63,2
+SKU-00553,Outdoor & Garden,"Reno, NV",19.82,2
+SKU-00554,Outdoor & Garden,"Dallas, TX",12.26,2
+SKU-00555,Kitchen,"Reno, NV",11.37,4
+SKU-00556,Outdoor & Garden,"Columbus, OH",5.58,1
+SKU-00557,Electronics,"Reno, NV",19.08,3
+SKU-00558,Holiday Decor,"Reno, NV",5.7,4
+SKU-00559,Electronics,"Memphis, TN",7.56,3
+SKU-00560,Holiday Decor,"Reno, NV",14.8,2
+SKU-00561,Holiday Decor,"Dallas, TX",29.16,3
+SKU-00562,Cleaning,"Dallas, TX",20.4,3
+SKU-00563,Electronics,"Memphis, TN",34.99,2
+SKU-00564,Heating & Cooling,"Reno, NV",18.77,2
+SKU-00565,Office Supplies,"Memphis, TN",13.99,3
+SKU-00566,Outdoor & Garden,"Columbus, OH",15.14,3
+SKU-00567,Kitchen,"Reno, NV",9.45,2
+SKU-00568,Kitchen,"Memphis, TN",20.26,3
+SKU-00569,Outdoor & Garden,"Memphis, TN",52.06,2
+SKU-00570,Electronics,"Columbus, OH",36.18,2
+SKU-00571,Electronics,"Reno, NV",35.64,3
+SKU-00572,Electronics,"Dallas, TX",26.87,2
+SKU-00573,Cleaning,"Columbus, OH",23.82,2
+SKU-00574,Cleaning,"Memphis, TN",21.43,3
+SKU-00575,Heating & Cooling,"Dallas, TX",8.21,1
+SKU-00576,Electronics,"Dallas, TX",7.91,3
+SKU-00577,Holiday Decor,"Dallas, TX",9.12,4
+SKU-00578,Office Supplies,"Columbus, OH",42.18,1
+SKU-00579,Kitchen,"Memphis, TN",11.8,2
+SKU-00580,Cleaning,"Memphis, TN",32.94,4
+SKU-00581,Holiday Decor,"Dallas, TX",7.79,1
+SKU-00582,Holiday Decor,"Dallas, TX",15.76,2
+SKU-00583,Office Supplies,"Columbus, OH",8.92,4
+SKU-00584,Holiday Decor,"Dallas, TX",34.48,1
+SKU-00585,Holiday Decor,"Reno, NV",97.33,1
+SKU-00586,Electronics,"Memphis, TN",7.22,2
+SKU-00587,Heating & Cooling,"Memphis, TN",25.0,1
+SKU-00588,Office Supplies,"Columbus, OH",10.1,1
+SKU-00589,Heating & Cooling,"Dallas, TX",35.16,2
+SKU-00590,Cleaning,"Memphis, TN",76.99,2
+SKU-00591,Cleaning,"Columbus, OH",12.95,4
+SKU-00592,Office Supplies,"Columbus, OH",44.73,4
+SKU-00593,Outdoor & Garden,"Dallas, TX",18.1,1
+SKU-00594,Outdoor & Garden,"Reno, NV",11.05,2
+SKU-00595,Heating & Cooling,"Reno, NV",14.55,1
+SKU-00596,Outdoor & Garden,"Reno, NV",51.43,2
+SKU-00597,Heating & Cooling,"Dallas, TX",28.28,2
+SKU-00598,Office Supplies,"Memphis, TN",18.84,2
+SKU-00599,Kitchen,"Dallas, TX",17.51,1
+SKU-00600,Kitchen,"Memphis, TN",12.15,4
+SKU-00601,Electronics,"Dallas, TX",34.21,2
+SKU-00602,Cleaning,"Dallas, TX",116.29,1
+SKU-00603,Office Supplies,"Reno, NV",17.61,2
+SKU-00604,Holiday Decor,"Dallas, TX",8.67,3
+SKU-00605,Electronics,"Columbus, OH",27.57,2
+SKU-00606,Outdoor & Garden,"Dallas, TX",31.24,2
+SKU-00607,Cleaning,"Memphis, TN",48.73,3
+SKU-00608,Office Supplies,"Columbus, OH",7.53,1
+SKU-00609,Office Supplies,"Dallas, TX",25.69,4
+SKU-00610,Heating & Cooling,"Dallas, TX",10.1,4
+SKU-00611,Heating & Cooling,"Reno, NV",62.23,2
+SKU-00612,Holiday Decor,"Memphis, TN",37.49,2
+SKU-00613,Outdoor & Garden,"Memphis, TN",17.31,3
+SKU-00614,Office Supplies,"Memphis, TN",7.48,4
+SKU-00615,Office Supplies,"Memphis, TN",95.96,2
+SKU-00616,Holiday Decor,"Memphis, TN",17.91,2
+SKU-00617,Electronics,"Memphis, TN",42.4,4
+SKU-00618,Office Supplies,"Reno, NV",4.21,4
+SKU-00619,Outdoor & Garden,"Columbus, OH",22.53,3
+SKU-00620,Outdoor & Garden,"Memphis, TN",38.14,2
+SKU-00621,Holiday Decor,"Reno, NV",3.45,2
+SKU-00622,Heating & Cooling,"Memphis, TN",25.29,4
+SKU-00623,Electronics,"Memphis, TN",57.15,2
+SKU-00624,Cleaning,"Columbus, OH",6.06,3
+SKU-00625,Electronics,"Reno, NV",18.17,3
+SKU-00626,Office Supplies,"Memphis, TN",15.19,2
+SKU-00627,Office Supplies,"Memphis, TN",12.07,1
+SKU-00628,Electronics,"Columbus, OH",12.1,2
+SKU-00629,Kitchen,"Reno, NV",9.69,3
+SKU-00630,Electronics,"Memphis, TN",10.75,4
+SKU-00631,Heating & Cooling,"Columbus, OH",19.1,2
+SKU-00632,Heating & Cooling,"Columbus, OH",21.41,3
+SKU-00633,Outdoor & Garden,"Memphis, TN",6.77,2
+SKU-00634,Holiday Decor,"Dallas, TX",12.31,4
+SKU-00635,Cleaning,"Memphis, TN",21.78,2
+SKU-00636,Office Supplies,"Memphis, TN",53.09,2
+SKU-00637,Office Supplies,"Memphis, TN",53.59,3
+SKU-00638,Outdoor & Garden,"Columbus, OH",19.64,3
+SKU-00639,Outdoor & Garden,"Columbus, OH",22.04,2
+SKU-00640,Outdoor & Garden,"Memphis, TN",6.36,2
+SKU-00641,Holiday Decor,"Reno, NV",21.35,2
+SKU-00642,Cleaning,"Reno, NV",4.34,3
+SKU-00643,Cleaning,"Memphis, TN",14.68,2
+SKU-00644,Cleaning,"Reno, NV",6.95,2
+SKU-00645,Holiday Decor,"Reno, NV",10.82,1
+SKU-00646,Holiday Decor,"Memphis, TN",22.41,2
+SKU-00647,Electronics,"Dallas, TX",23.69,1
+SKU-00648,Kitchen,"Dallas, TX",55.39,3
+SKU-00649,Kitchen,"Columbus, OH",23.93,2
+SKU-00650,Office Supplies,"Columbus, OH",13.23,2
+SKU-00651,Outdoor & Garden,"Columbus, OH",33.5,2
+SKU-00652,Cleaning,"Dallas, TX",5.18,3
+SKU-00653,Holiday Decor,"Dallas, TX",77.45,3
+SKU-00654,Holiday Decor,"Columbus, OH",3.54,1
+SKU-00655,Cleaning,"Memphis, TN",34.0,4
+SKU-00656,Office Supplies,"Memphis, TN",30.89,2
+SKU-00657,Heating & Cooling,"Dallas, TX",12.45,1
+SKU-00658,Electronics,"Dallas, TX",13.89,1
+SKU-00659,Holiday Decor,"Reno, NV",5.98,3
+SKU-00660,Cleaning,"Dallas, TX",21.7,2
+SKU-00661,Holiday Decor,"Reno, NV",30.71,3
+SKU-00662,Holiday Decor,"Columbus, OH",12.85,3
+SKU-00663,Cleaning,"Reno, NV",28.01,1
+SKU-00664,Electronics,"Columbus, OH",34.46,3
+SKU-00665,Holiday Decor,"Reno, NV",10.72,3
+SKU-00666,Holiday Decor,"Columbus, OH",39.41,2
+SKU-00667,Office Supplies,"Reno, NV",28.71,3
+SKU-00668,Kitchen,"Reno, NV",21.08,2
+SKU-00669,Office Supplies,"Columbus, OH",36.85,2
+SKU-00670,Kitchen,"Reno, NV",25.54,1
+SKU-00671,Cleaning,"Memphis, TN",11.11,2
+SKU-00672,Holiday Decor,"Memphis, TN",11.86,1
+SKU-00673,Cleaning,"Columbus, OH",23.8,3
+SKU-00674,Cleaning,"Columbus, OH",48.22,1
+SKU-00675,Electronics,"Memphis, TN",22.95,2
+SKU-00676,Office Supplies,"Dallas, TX",14.5,3
+SKU-00677,Cleaning,"Columbus, OH",20.55,4
+SKU-00678,Electronics,"Dallas, TX",7.75,3
+SKU-00679,Electronics,"Reno, NV",49.67,2
+SKU-00680,Electronics,"Reno, NV",61.54,2
+SKU-00681,Holiday Decor,"Memphis, TN",75.35,4
+SKU-00682,Electronics,"Columbus, OH",40.32,3
+SKU-00683,Office Supplies,"Dallas, TX",11.53,2
+SKU-00684,Electronics,"Dallas, TX",17.82,4
+SKU-00685,Cleaning,"Columbus, OH",14.39,2
+SKU-00686,Heating & Cooling,"Memphis, TN",27.85,1
+SKU-00687,Outdoor & Garden,"Dallas, TX",57.86,4
+SKU-00688,Kitchen,"Columbus, OH",2.79,3
+SKU-00689,Heating & Cooling,"Dallas, TX",27.34,2
+SKU-00690,Cleaning,"Reno, NV",24.06,1
+SKU-00691,Cleaning,"Memphis, TN",24.65,3
+SKU-00692,Office Supplies,"Columbus, OH",33.49,3
+SKU-00693,Cleaning,"Columbus, OH",9.84,1
+SKU-00694,Office Supplies,"Columbus, OH",41.68,2
+SKU-00695,Office Supplies,"Columbus, OH",25.45,2
+SKU-00696,Heating & Cooling,"Memphis, TN",16.74,4
+SKU-00697,Kitchen,"Dallas, TX",20.02,1
+SKU-00698,Heating & Cooling,"Dallas, TX",13.97,1
+SKU-00699,Kitchen,"Dallas, TX",21.17,2
+SKU-00700,Cleaning,"Dallas, TX",31.35,2
+SKU-00701,Cleaning,"Dallas, TX",7.1,2
+SKU-00702,Heating & Cooling,"Reno, NV",14.96,2
+SKU-00703,Cleaning,"Memphis, TN",13.58,3
+SKU-00704,Cleaning,"Memphis, TN",19.15,2
+SKU-00705,Heating & Cooling,"Dallas, TX",15.71,2
+SKU-00706,Outdoor & Garden,"Memphis, TN",4.84,2
+SKU-00707,Kitchen,"Reno, NV",28.47,2
+SKU-00708,Holiday Decor,"Reno, NV",50.8,1
+SKU-00709,Office Supplies,"Columbus, OH",11.29,1
+SKU-00710,Outdoor & Garden,"Memphis, TN",22.41,2
+SKU-00711,Heating & Cooling,"Reno, NV",11.37,3
+SKU-00712,Kitchen,"Columbus, OH",23.05,4
+SKU-00713,Kitchen,"Columbus, OH",16.61,1
+SKU-00714,Holiday Decor,"Dallas, TX",47.04,4
+SKU-00715,Holiday Decor,"Columbus, OH",12.65,2
+SKU-00716,Office Supplies,"Reno, NV",32.81,2
+SKU-00717,Holiday Decor,"Memphis, TN",11.12,1
+SKU-00718,Holiday Decor,"Memphis, TN",12.84,1
+SKU-00719,Holiday Decor,"Dallas, TX",21.49,1
+SKU-00720,Office Supplies,"Columbus, OH",5.38,2
+SKU-00721,Office Supplies,"Dallas, TX",9.75,4
+SKU-00722,Kitchen,"Reno, NV",38.04,4
+SKU-00723,Heating & Cooling,"Dallas, TX",11.42,3
+SKU-00724,Heating & Cooling,"Columbus, OH",6.75,3
+SKU-00725,Holiday Decor,"Columbus, OH",6.29,2
+SKU-00726,Cleaning,"Dallas, TX",20.96,2
+SKU-00727,Cleaning,"Columbus, OH",12.6,2
+SKU-00728,Cleaning,"Reno, NV",20.43,3
+SKU-00729,Holiday Decor,"Reno, NV",2.12,2
+SKU-00730,Electronics,"Reno, NV",10.34,2
+SKU-00731,Office Supplies,"Columbus, OH",10.49,2
+SKU-00732,Holiday Decor,"Columbus, OH",35.46,1
+SKU-00733,Kitchen,"Columbus, OH",39.16,3
+SKU-00734,Electronics,"Dallas, TX",32.8,3
+SKU-00735,Office Supplies,"Reno, NV",3.92,4
+SKU-00736,Outdoor & Garden,"Reno, NV",37.94,3
+SKU-00737,Holiday Decor,"Dallas, TX",50.28,3
+SKU-00738,Electronics,"Reno, NV",10.23,2
+SKU-00739,Office Supplies,"Columbus, OH",24.06,1
+SKU-00740,Heating & Cooling,"Columbus, OH",27.02,3
+SKU-00741,Electronics,"Dallas, TX",13.85,1
+SKU-00742,Holiday Decor,"Dallas, TX",21.35,2
+SKU-00743,Holiday Decor,"Reno, NV",10.12,1
+SKU-00744,Outdoor & Garden,"Reno, NV",21.83,4
+SKU-00745,Electronics,"Dallas, TX",17.37,3
+SKU-00746,Cleaning,"Memphis, TN",23.84,2
+SKU-00747,Holiday Decor,"Memphis, TN",87.29,3
+SKU-00748,Office Supplies,"Dallas, TX",8.32,2
+SKU-00749,Heating & Cooling,"Columbus, OH",49.76,2
+SKU-00750,Electronics,"Reno, NV",20.89,3
+SKU-00751,Electronics,"Memphis, TN",19.62,2
+SKU-00752,Heating & Cooling,"Columbus, OH",3.59,1
+SKU-00753,Heating & Cooling,"Columbus, OH",42.24,2
+SKU-00754,Electronics,"Memphis, TN",7.71,3
+SKU-00755,Heating & Cooling,"Reno, NV",9.15,2
+SKU-00756,Holiday Decor,"Columbus, OH",15.66,2
+SKU-00757,Cleaning,"Memphis, TN",15.0,1
+SKU-00758,Heating & Cooling,"Reno, NV",9.75,4
+SKU-00759,Cleaning,"Memphis, TN",62.17,1
+SKU-00760,Kitchen,"Reno, NV",33.33,3
+SKU-00761,Heating & Cooling,"Memphis, TN",134.19,2
+SKU-00762,Outdoor & Garden,"Dallas, TX",10.81,1
+SKU-00763,Heating & Cooling,"Dallas, TX",10.45,4
+SKU-00764,Office Supplies,"Memphis, TN",94.65,1
+SKU-00765,Electronics,"Dallas, TX",7.16,1
+SKU-00766,Office Supplies,"Dallas, TX",24.73,2
+SKU-00767,Outdoor & Garden,"Memphis, TN",15.55,1
+SKU-00768,Outdoor & Garden,"Memphis, TN",16.15,3
+SKU-00769,Heating & Cooling,"Memphis, TN",6.42,4
+SKU-00770,Office Supplies,"Memphis, TN",11.57,1
+SKU-00771,Office Supplies,"Dallas, TX",95.63,3
+SKU-00772,Holiday Decor,"Dallas, TX",22.74,2
+SKU-00773,Kitchen,"Reno, NV",67.1,1
+SKU-00774,Heating & Cooling,"Reno, NV",12.12,2
+SKU-00775,Heating & Cooling,"Columbus, OH",22.44,2
+SKU-00776,Electronics,"Columbus, OH",33.83,2
+SKU-00777,Office Supplies,"Columbus, OH",33.44,1
+SKU-00778,Kitchen,"Memphis, TN",17.33,2
+SKU-00779,Kitchen,"Columbus, OH",21.29,3
+SKU-00780,Heating & Cooling,"Reno, NV",48.4,2
+SKU-00781,Kitchen,"Columbus, OH",26.09,1
+SKU-00782,Cleaning,"Dallas, TX",4.89,3
+SKU-00783,Outdoor & Garden,"Reno, NV",12.4,4
+SKU-00784,Holiday Decor,"Memphis, TN",8.34,4
+SKU-00785,Heating & Cooling,"Columbus, OH",5.21,3
+SKU-00786,Kitchen,"Columbus, OH",38.54,1
+SKU-00787,Electronics,"Dallas, TX",47.6,2
+SKU-00788,Holiday Decor,"Memphis, TN",10.9,2
+SKU-00789,Outdoor & Garden,"Memphis, TN",15.67,1
+SKU-00790,Kitchen,"Memphis, TN",98.53,1
+SKU-00791,Holiday Decor,"Dallas, TX",17.82,3
+SKU-00792,Kitchen,"Reno, NV",18.86,1
+SKU-00793,Outdoor & Garden,"Columbus, OH",25.96,3
+SKU-00794,Heating & Cooling,"Dallas, TX",57.36,2
+SKU-00795,Holiday Decor,"Columbus, OH",30.25,1
+SKU-00796,Cleaning,"Columbus, OH",47.75,2
+SKU-00797,Office Supplies,"Columbus, OH",9.36,3
+SKU-00798,Kitchen,"Dallas, TX",40.41,2
+SKU-00799,Kitchen,"Columbus, OH",18.95,2
+SKU-00800,Kitchen,"Reno, NV",10.67,2
+SKU-00801,Electronics,"Dallas, TX",31.61,1
+SKU-00802,Heating & Cooling,"Memphis, TN",154.96,1
+SKU-00803,Kitchen,"Reno, NV",24.21,4
+SKU-00804,Heating & Cooling,"Reno, NV",46.49,3
+SKU-00805,Office Supplies,"Reno, NV",16.5,3
+SKU-00806,Holiday Decor,"Columbus, OH",5.9,3
+SKU-00807,Electronics,"Columbus, OH",31.56,2
+SKU-00808,Outdoor & Garden,"Reno, NV",9.1,3
+SKU-00809,Office Supplies,"Columbus, OH",17.04,2
+SKU-00810,Outdoor & Garden,"Memphis, TN",98.0,2
+SKU-00811,Holiday Decor,"Dallas, TX",4.83,2
+SKU-00812,Kitchen,"Dallas, TX",27.2,2
+SKU-00813,Heating & Cooling,"Memphis, TN",30.79,4
+SKU-00814,Holiday Decor,"Memphis, TN",26.4,3
+SKU-00815,Kitchen,"Memphis, TN",12.78,2
+SKU-00816,Cleaning,"Reno, NV",23.72,1
+SKU-00817,Kitchen,"Reno, NV",9.53,3
+SKU-00818,Outdoor & Garden,"Dallas, TX",70.56,1
+SKU-00819,Holiday Decor,"Dallas, TX",23.25,4
+SKU-00820,Cleaning,"Memphis, TN",58.58,4
+SKU-00821,Electronics,"Dallas, TX",16.21,2
+SKU-00822,Heating & Cooling,"Columbus, OH",40.97,1
+SKU-00823,Holiday Decor,"Columbus, OH",35.54,3
+SKU-00824,Electronics,"Reno, NV",8.2,3
+SKU-00825,Outdoor & Garden,"Reno, NV",72.74,2
+SKU-00826,Electronics,"Columbus, OH",178.04,3
+SKU-00827,Holiday Decor,"Memphis, TN",48.05,3
+SKU-00828,Kitchen,"Memphis, TN",7.0,1
+SKU-00829,Office Supplies,"Memphis, TN",10.46,2
+SKU-00830,Holiday Decor,"Dallas, TX",3.45,2
+SKU-00831,Holiday Decor,"Memphis, TN",10.72,4
+SKU-00832,Outdoor & Garden,"Columbus, OH",84.66,3
+SKU-00833,Electronics,"Columbus, OH",46.92,1
+SKU-00834,Cleaning,"Dallas, TX",9.49,2
+SKU-00835,Electronics,"Columbus, OH",7.45,2
+SKU-00836,Office Supplies,"Memphis, TN",12.2,4
+SKU-00837,Electronics,"Dallas, TX",48.79,3
+SKU-00838,Outdoor & Garden,"Dallas, TX",30.41,3
+SKU-00839,Holiday Decor,"Dallas, TX",67.79,1
+SKU-00840,Office Supplies,"Dallas, TX",12.26,2
+SKU-00841,Office Supplies,"Reno, NV",22.64,3
+SKU-00842,Outdoor & Garden,"Memphis, TN",11.6,2
+SKU-00843,Outdoor & Garden,"Dallas, TX",17.52,4
+SKU-00844,Office Supplies,"Columbus, OH",16.0,2
+SKU-00845,Cleaning,"Memphis, TN",16.19,3
+SKU-00846,Kitchen,"Reno, NV",32.88,3
+SKU-00847,Holiday Decor,"Dallas, TX",14.06,4
+SKU-00848,Cleaning,"Memphis, TN",18.31,3
+SKU-00849,Electronics,"Reno, NV",10.08,3
+SKU-00850,Holiday Decor,"Reno, NV",53.91,3
+SKU-00851,Electronics,"Dallas, TX",81.64,1
+SKU-00852,Heating & Cooling,"Dallas, TX",98.46,1
+SKU-00853,Kitchen,"Memphis, TN",39.54,2
+SKU-00854,Holiday Decor,"Dallas, TX",20.04,2
+SKU-00855,Cleaning,"Memphis, TN",9.8,2
+SKU-00856,Outdoor & Garden,"Columbus, OH",8.89,2
+SKU-00857,Outdoor & Garden,"Dallas, TX",19.41,2
+SKU-00858,Electronics,"Memphis, TN",7.66,1
+SKU-00859,Heating & Cooling,"Dallas, TX",38.01,3
+SKU-00860,Electronics,"Dallas, TX",25.28,2
+SKU-00861,Kitchen,"Reno, NV",7.07,2
+SKU-00862,Kitchen,"Reno, NV",17.39,3
+SKU-00863,Cleaning,"Reno, NV",40.84,1
+SKU-00864,Outdoor & Garden,"Dallas, TX",52.2,3
+SKU-00865,Outdoor & Garden,"Columbus, OH",24.71,4
+SKU-00866,Outdoor & Garden,"Reno, NV",34.62,2
+SKU-00867,Outdoor & Garden,"Dallas, TX",27.02,2
+SKU-00868,Electronics,"Dallas, TX",14.57,2
+SKU-00869,Office Supplies,"Memphis, TN",23.6,1
+SKU-00870,Outdoor & Garden,"Memphis, TN",23.18,3
+SKU-00871,Holiday Decor,"Memphis, TN",13.19,1
+SKU-00872,Heating & Cooling,"Columbus, OH",25.59,4
+SKU-00873,Electronics,"Dallas, TX",20.67,1
+SKU-00874,Cleaning,"Reno, NV",28.52,3
+SKU-00875,Outdoor & Garden,"Columbus, OH",21.25,1
+SKU-00876,Holiday Decor,"Reno, NV",20.89,4
+SKU-00877,Kitchen,"Dallas, TX",4.99,1
+SKU-00878,Holiday Decor,"Memphis, TN",137.1,2
+SKU-00879,Heating & Cooling,"Columbus, OH",37.4,1
+SKU-00880,Holiday Decor,"Memphis, TN",29.83,2
+SKU-00881,Holiday Decor,"Memphis, TN",85.79,3
+SKU-00882,Kitchen,"Dallas, TX",46.64,2
+SKU-00883,Office Supplies,"Dallas, TX",30.89,2
+SKU-00884,Office Supplies,"Dallas, TX",35.64,2
+SKU-00885,Kitchen,"Reno, NV",79.69,3
+SKU-00886,Cleaning,"Memphis, TN",26.06,3
+SKU-00887,Outdoor & Garden,"Reno, NV",7.23,3
+SKU-00888,Office Supplies,"Memphis, TN",6.36,3
+SKU-00889,Cleaning,"Reno, NV",63.61,3
+SKU-00890,Holiday Decor,"Columbus, OH",18.06,2
+SKU-00891,Electronics,"Reno, NV",32.47,2
+SKU-00892,Heating & Cooling,"Dallas, TX",19.75,3
+SKU-00893,Outdoor & Garden,"Columbus, OH",30.2,2
+SKU-00894,Cleaning,"Reno, NV",10.78,2
+SKU-00895,Cleaning,"Dallas, TX",30.72,2
+SKU-00896,Heating & Cooling,"Columbus, OH",3.46,1
+SKU-00897,Electronics,"Reno, NV",16.96,4
+SKU-00898,Kitchen,"Memphis, TN",7.17,2
+SKU-00899,Outdoor & Garden,"Columbus, OH",21.13,1
+SKU-00900,Kitchen,"Columbus, OH",22.68,4
+SKU-00901,Holiday Decor,"Memphis, TN",18.6,3
+SKU-00902,Electronics,"Memphis, TN",23.65,4
+SKU-00903,Heating & Cooling,"Reno, NV",5.15,1
+SKU-00904,Outdoor & Garden,"Dallas, TX",8.87,2
+SKU-00905,Electronics,"Dallas, TX",17.61,2
+SKU-00906,Heating & Cooling,"Dallas, TX",28.33,2
+SKU-00907,Holiday Decor,"Dallas, TX",25.61,2
+SKU-00908,Kitchen,"Memphis, TN",5.32,1
+SKU-00909,Holiday Decor,"Dallas, TX",58.54,3
+SKU-00910,Holiday Decor,"Reno, NV",18.95,1
+SKU-00911,Office Supplies,"Reno, NV",75.14,2
+SKU-00912,Outdoor & Garden,"Dallas, TX",35.54,2
+SKU-00913,Office Supplies,"Memphis, TN",51.97,4
+SKU-00914,Electronics,"Columbus, OH",31.51,2
+SKU-00915,Electronics,"Columbus, OH",14.27,2
+SKU-00916,Cleaning,"Dallas, TX",16.72,2
+SKU-00917,Kitchen,"Columbus, OH",41.24,3
+SKU-00918,Heating & Cooling,"Columbus, OH",15.47,3
+SKU-00919,Electronics,"Dallas, TX",4.51,2
+SKU-00920,Outdoor & Garden,"Reno, NV",20.5,3
+SKU-00921,Kitchen,"Reno, NV",24.86,2
+SKU-00922,Cleaning,"Memphis, TN",29.36,4
+SKU-00923,Office Supplies,"Memphis, TN",35.79,4
+SKU-00924,Office Supplies,"Dallas, TX",101.15,3
+SKU-00925,Cleaning,"Columbus, OH",6.2,3
+SKU-00926,Electronics,"Columbus, OH",83.97,1
+SKU-00927,Outdoor & Garden,"Dallas, TX",36.27,3
+SKU-00928,Office Supplies,"Memphis, TN",20.27,3
+SKU-00929,Holiday Decor,"Dallas, TX",6.94,2
+SKU-00930,Heating & Cooling,"Columbus, OH",21.62,3
+SKU-00931,Electronics,"Reno, NV",32.94,1
+SKU-00932,Outdoor & Garden,"Reno, NV",19.71,2
+SKU-00933,Holiday Decor,"Dallas, TX",14.04,1
+SKU-00934,Holiday Decor,"Reno, NV",12.6,2
+SKU-00935,Heating & Cooling,"Memphis, TN",10.77,1
+SKU-00936,Kitchen,"Columbus, OH",33.92,1
+SKU-00937,Kitchen,"Dallas, TX",32.07,3
+SKU-00938,Outdoor & Garden,"Memphis, TN",43.64,3
+SKU-00939,Heating & Cooling,"Dallas, TX",10.91,3
+SKU-00940,Holiday Decor,"Memphis, TN",59.01,3
+SKU-00941,Electronics,"Dallas, TX",147.51,2
+SKU-00942,Holiday Decor,"Reno, NV",21.93,1
+SKU-00943,Holiday Decor,"Memphis, TN",50.64,2
+SKU-00944,Kitchen,"Columbus, OH",7.03,4
+SKU-00945,Cleaning,"Dallas, TX",135.76,2
+SKU-00946,Heating & Cooling,"Reno, NV",33.45,3
+SKU-00947,Kitchen,"Columbus, OH",54.25,3
+SKU-00948,Electronics,"Dallas, TX",25.59,3
+SKU-00949,Electronics,"Dallas, TX",5.71,3
+SKU-00950,Holiday Decor,"Memphis, TN",30.03,3
+SKU-00951,Cleaning,"Columbus, OH",20.12,2
+SKU-00952,Cleaning,"Columbus, OH",42.31,1
+SKU-00953,Heating & Cooling,"Dallas, TX",10.35,3
+SKU-00954,Cleaning,"Columbus, OH",1.79,3
+SKU-00955,Electronics,"Memphis, TN",19.07,3
+SKU-00956,Electronics,"Memphis, TN",15.45,3
+SKU-00957,Electronics,"Reno, NV",36.23,2
+SKU-00958,Heating & Cooling,"Dallas, TX",10.15,2
+SKU-00959,Office Supplies,"Dallas, TX",14.89,2
+SKU-00960,Cleaning,"Columbus, OH",15.01,3
+SKU-00961,Outdoor & Garden,"Columbus, OH",11.21,3
+SKU-00962,Heating & Cooling,"Memphis, TN",31.63,2
+SKU-00963,Heating & Cooling,"Columbus, OH",16.13,2
+SKU-00964,Holiday Decor,"Dallas, TX",13.61,3
+SKU-00965,Outdoor & Garden,"Dallas, TX",11.67,2
+SKU-00966,Heating & Cooling,"Memphis, TN",15.82,2
+SKU-00967,Electronics,"Columbus, OH",69.01,2
+SKU-00968,Office Supplies,"Columbus, OH",16.69,1
+SKU-00969,Cleaning,"Dallas, TX",11.93,1
+SKU-00970,Outdoor & Garden,"Dallas, TX",21.98,3
+SKU-00971,Outdoor & Garden,"Dallas, TX",38.29,3
+SKU-00972,Electronics,"Columbus, OH",20.35,2
+SKU-00973,Electronics,"Memphis, TN",28.18,1
+SKU-00974,Outdoor & Garden,"Dallas, TX",33.55,1
+SKU-00975,Heating & Cooling,"Columbus, OH",37.02,1
+SKU-00976,Office Supplies,"Dallas, TX",24.23,3
+SKU-00977,Kitchen,"Columbus, OH",6.69,1
+SKU-00978,Cleaning,"Memphis, TN",18.41,1
+SKU-00979,Outdoor & Garden,"Reno, NV",12.03,3
+SKU-00980,Outdoor & Garden,"Dallas, TX",36.24,3
+SKU-00981,Outdoor & Garden,"Memphis, TN",56.4,3
+SKU-00982,Kitchen,"Reno, NV",14.99,4
+SKU-00983,Office Supplies,"Dallas, TX",36.52,3
+SKU-00984,Office Supplies,"Reno, NV",27.26,3
+SKU-00985,Heating & Cooling,"Columbus, OH",16.83,4
+SKU-00986,Cleaning,"Columbus, OH",61.66,4
+SKU-00987,Electronics,"Dallas, TX",14.0,1
+SKU-00988,Kitchen,"Reno, NV",11.69,3
+SKU-00989,Electronics,"Reno, NV",10.08,3
+SKU-00990,Cleaning,"Memphis, TN",46.81,3
+SKU-00991,Outdoor & Garden,"Reno, NV",11.14,2
+SKU-00992,Cleaning,"Reno, NV",11.03,3
+SKU-00993,Kitchen,"Memphis, TN",47.42,3
+SKU-00994,Kitchen,"Reno, NV",26.67,1
+SKU-00995,Heating & Cooling,"Memphis, TN",17.77,2
+SKU-00996,Holiday Decor,"Columbus, OH",10.19,2
+SKU-00997,Holiday Decor,"Memphis, TN",24.24,3
+SKU-00998,Outdoor & Garden,"Reno, NV",8.62,4
+SKU-00999,Holiday Decor,"Dallas, TX",23.48,2
+SKU-01000,Heating & Cooling,"Memphis, TN",22.58,4
+SKU-01001,Office Supplies,"Reno, NV",18.98,3
+SKU-01002,Electronics,"Memphis, TN",23.38,2
+SKU-01003,Cleaning,"Reno, NV",32.74,4
+SKU-01004,Heating & Cooling,"Reno, NV",4.78,1
+SKU-01005,Kitchen,"Memphis, TN",8.73,2
+SKU-01006,Electronics,"Dallas, TX",35.79,3
+SKU-01007,Electronics,"Memphis, TN",17.79,1
+SKU-01008,Holiday Decor,"Reno, NV",39.5,2
+SKU-01009,Holiday Decor,"Memphis, TN",77.65,3
+SKU-01010,Outdoor & Garden,"Dallas, TX",69.24,1
+SKU-01011,Cleaning,"Reno, NV",44.21,3
+SKU-01012,Holiday Decor,"Dallas, TX",21.84,3
+SKU-01013,Holiday Decor,"Reno, NV",51.8,4
+SKU-01014,Holiday Decor,"Reno, NV",12.54,3
+SKU-01015,Outdoor & Garden,"Dallas, TX",23.64,3
+SKU-01016,Outdoor & Garden,"Dallas, TX",16.49,3
+SKU-01017,Kitchen,"Dallas, TX",13.94,1
+SKU-01018,Office Supplies,"Memphis, TN",11.26,2
+SKU-01019,Holiday Decor,"Columbus, OH",28.38,4
+SKU-01020,Cleaning,"Dallas, TX",5.98,4
+SKU-01021,Heating & Cooling,"Columbus, OH",4.33,2
+SKU-01022,Holiday Decor,"Memphis, TN",44.76,3
+SKU-01023,Holiday Decor,"Dallas, TX",27.94,2
+SKU-01024,Office Supplies,"Reno, NV",38.91,2
+SKU-01025,Outdoor & Garden,"Reno, NV",18.38,2
+SKU-01026,Electronics,"Reno, NV",29.41,2
+SKU-01027,Holiday Decor,"Columbus, OH",13.67,2
+SKU-01028,Heating & Cooling,"Memphis, TN",13.36,2
+SKU-01029,Kitchen,"Columbus, OH",8.3,2
+SKU-01030,Office Supplies,"Dallas, TX",83.76,1
+SKU-01031,Cleaning,"Memphis, TN",9.42,2
+SKU-01032,Electronics,"Reno, NV",70.3,2
+SKU-01033,Kitchen,"Columbus, OH",7.72,2
+SKU-01034,Office Supplies,"Memphis, TN",9.84,1
+SKU-01035,Holiday Decor,"Memphis, TN",53.13,3
+SKU-01036,Kitchen,"Memphis, TN",31.97,3
+SKU-01037,Electronics,"Columbus, OH",27.98,3
+SKU-01038,Office Supplies,"Memphis, TN",9.65,1
+SKU-01039,Office Supplies,"Dallas, TX",43.41,3
+SKU-01040,Outdoor & Garden,"Reno, NV",10.18,3
+SKU-01041,Office Supplies,"Memphis, TN",25.64,2
+SKU-01042,Cleaning,"Dallas, TX",11.37,3
+SKU-01043,Cleaning,"Dallas, TX",68.87,2
+SKU-01044,Electronics,"Memphis, TN",27.67,2
+SKU-01045,Kitchen,"Reno, NV",58.58,2
+SKU-01046,Electronics,"Memphis, TN",17.82,2
+SKU-01047,Outdoor & Garden,"Columbus, OH",11.44,2
+SKU-01048,Kitchen,"Memphis, TN",6.8,2
+SKU-01049,Heating & Cooling,"Columbus, OH",24.63,2
+SKU-01050,Holiday Decor,"Columbus, OH",51.92,2
+SKU-01051,Electronics,"Reno, NV",30.79,3
+SKU-01052,Kitchen,"Memphis, TN",11.45,3
+SKU-01053,Office Supplies,"Columbus, OH",14.1,2
+SKU-01054,Electronics,"Columbus, OH",14.1,2
+SKU-01055,Holiday Decor,"Reno, NV",19.68,3
+SKU-01056,Electronics,"Reno, NV",35.0,2
+SKU-01057,Holiday Decor,"Reno, NV",22.48,3
+SKU-01058,Heating & Cooling,"Columbus, OH",35.48,2
+SKU-01059,Kitchen,"Columbus, OH",28.62,1
+SKU-01060,Electronics,"Memphis, TN",8.98,2
+SKU-01061,Outdoor & Garden,"Memphis, TN",21.69,3
+SKU-01062,Cleaning,"Memphis, TN",9.09,4
+SKU-01063,Holiday Decor,"Reno, NV",21.73,3
+SKU-01064,Electronics,"Dallas, TX",28.48,3
+SKU-01065,Cleaning,"Memphis, TN",10.85,4
+SKU-01066,Heating & Cooling,"Dallas, TX",7.06,2
+SKU-01067,Kitchen,"Memphis, TN",23.84,1
+SKU-01068,Electronics,"Memphis, TN",18.34,2
+SKU-01069,Heating & Cooling,"Dallas, TX",50.84,3
+SKU-01070,Cleaning,"Memphis, TN",11.98,2
+SKU-01071,Outdoor & Garden,"Memphis, TN",74.03,3
+SKU-01072,Heating & Cooling,"Reno, NV",34.0,2
+SKU-01073,Heating & Cooling,"Columbus, OH",6.08,2
+SKU-01074,Office Supplies,"Columbus, OH",11.81,2
+SKU-01075,Cleaning,"Columbus, OH",20.65,1
+SKU-01076,Outdoor & Garden,"Columbus, OH",18.35,1
+SKU-01077,Outdoor & Garden,"Reno, NV",9.95,2
+SKU-01078,Cleaning,"Dallas, TX",4.76,4
+SKU-01079,Holiday Decor,"Reno, NV",15.77,4
+SKU-01080,Kitchen,"Memphis, TN",16.86,3
+SKU-01081,Holiday Decor,"Dallas, TX",31.83,3
+SKU-01082,Kitchen,"Columbus, OH",23.46,3
+SKU-01083,Holiday Decor,"Columbus, OH",8.57,3
+SKU-01084,Cleaning,"Dallas, TX",37.36,2
+SKU-01085,Outdoor & Garden,"Columbus, OH",12.58,3
+SKU-01086,Cleaning,"Dallas, TX",43.11,3
+SKU-01087,Holiday Decor,"Reno, NV",13.88,3
+SKU-01088,Outdoor & Garden,"Reno, NV",13.02,2
+SKU-01089,Electronics,"Columbus, OH",20.03,2
+SKU-01090,Cleaning,"Reno, NV",37.15,3
+SKU-01091,Heating & Cooling,"Dallas, TX",24.79,4
+SKU-01092,Office Supplies,"Reno, NV",7.17,3
+SKU-01093,Heating & Cooling,"Dallas, TX",43.6,2
+SKU-01094,Heating & Cooling,"Reno, NV",11.83,1
+SKU-01095,Holiday Decor,"Reno, NV",6.39,2
+SKU-01096,Holiday Decor,"Columbus, OH",5.21,2
+SKU-01097,Electronics,"Reno, NV",56.73,3
+SKU-01098,Office Supplies,"Dallas, TX",67.6,4
+SKU-01099,Holiday Decor,"Dallas, TX",13.06,2
+SKU-01100,Electronics,"Reno, NV",15.97,3
+SKU-01101,Outdoor & Garden,"Columbus, OH",19.28,1
+SKU-01102,Electronics,"Columbus, OH",7.39,2
+SKU-01103,Outdoor & Garden,"Columbus, OH",22.36,3
+SKU-01104,Outdoor & Garden,"Memphis, TN",31.2,3
+SKU-01105,Outdoor & Garden,"Memphis, TN",14.35,3
+SKU-01106,Office Supplies,"Reno, NV",24.33,1
+SKU-01107,Electronics,"Columbus, OH",14.45,1
+SKU-01108,Cleaning,"Reno, NV",45.29,3
+SKU-01109,Outdoor & Garden,"Memphis, TN",9.67,3
+SKU-01110,Kitchen,"Dallas, TX",13.84,2
+SKU-01111,Electronics,"Columbus, OH",62.81,2
+SKU-01112,Cleaning,"Dallas, TX",23.25,2
+SKU-01113,Heating & Cooling,"Reno, NV",137.25,1
+SKU-01114,Kitchen,"Dallas, TX",36.29,2
+SKU-01115,Holiday Decor,"Reno, NV",50.87,2
+SKU-01116,Heating & Cooling,"Columbus, OH",33.75,2
+SKU-01117,Electronics,"Reno, NV",11.0,1
+SKU-01118,Office Supplies,"Dallas, TX",42.46,2
+SKU-01119,Office Supplies,"Columbus, OH",9.11,2
+SKU-01120,Office Supplies,"Memphis, TN",5.43,2
+SKU-01121,Heating & Cooling,"Dallas, TX",27.45,1
+SKU-01122,Electronics,"Reno, NV",44.6,3
+SKU-01123,Kitchen,"Memphis, TN",54.06,2
+SKU-01124,Holiday Decor,"Columbus, OH",27.97,2
+SKU-01125,Kitchen,"Memphis, TN",19.01,4
+SKU-01126,Heating & Cooling,"Reno, NV",18.02,1
+SKU-01127,Office Supplies,"Dallas, TX",30.71,4
+SKU-01128,Cleaning,"Columbus, OH",44.79,2
+SKU-01129,Cleaning,"Reno, NV",20.53,3
+SKU-01130,Holiday Decor,"Dallas, TX",33.4,3
+SKU-01131,Cleaning,"Columbus, OH",50.71,2
+SKU-01132,Office Supplies,"Reno, NV",52.5,2
+SKU-01133,Outdoor & Garden,"Columbus, OH",51.07,1
+SKU-01134,Electronics,"Memphis, TN",39.22,4
+SKU-01135,Electronics,"Dallas, TX",80.29,1
+SKU-01136,Kitchen,"Reno, NV",9.96,4
+SKU-01137,Outdoor & Garden,"Memphis, TN",76.99,2
+SKU-01138,Kitchen,"Dallas, TX",21.37,3
+SKU-01139,Heating & Cooling,"Dallas, TX",5.86,3
+SKU-01140,Electronics,"Dallas, TX",22.21,3
+SKU-01141,Outdoor & Garden,"Memphis, TN",26.0,3
+SKU-01142,Cleaning,"Columbus, OH",7.0,2
+SKU-01143,Holiday Decor,"Memphis, TN",20.57,2
+SKU-01144,Electronics,"Dallas, TX",3.5,2
+SKU-01145,Cleaning,"Dallas, TX",78.26,1
+SKU-01146,Kitchen,"Dallas, TX",16.33,2
+SKU-01147,Office Supplies,"Memphis, TN",20.01,2
+SKU-01148,Kitchen,"Dallas, TX",43.2,4
+SKU-01149,Kitchen,"Columbus, OH",20.27,2
+SKU-01150,Heating & Cooling,"Memphis, TN",7.35,1
+SKU-01151,Office Supplies,"Reno, NV",4.29,3
+SKU-01152,Heating & Cooling,"Columbus, OH",34.1,2
+SKU-01153,Heating & Cooling,"Reno, NV",38.06,1
+SKU-01154,Office Supplies,"Columbus, OH",14.2,2
+SKU-01155,Kitchen,"Reno, NV",4.05,4
+SKU-01156,Outdoor & Garden,"Dallas, TX",26.07,1
+SKU-01157,Electronics,"Memphis, TN",19.81,2
+SKU-01158,Heating & Cooling,"Dallas, TX",32.89,3
+SKU-01159,Office Supplies,"Reno, NV",10.65,4
+SKU-01160,Kitchen,"Memphis, TN",3.77,4
+SKU-01161,Heating & Cooling,"Columbus, OH",12.95,1
+SKU-01162,Kitchen,"Dallas, TX",37.26,1
+SKU-01163,Office Supplies,"Columbus, OH",46.16,3
+SKU-01164,Outdoor & Garden,"Columbus, OH",15.21,3
+SKU-01165,Electronics,"Memphis, TN",12.81,2
+SKU-01166,Heating & Cooling,"Dallas, TX",4.73,2
+SKU-01167,Outdoor & Garden,"Dallas, TX",52.0,1
+SKU-01168,Kitchen,"Memphis, TN",13.97,3
+SKU-01169,Heating & Cooling,"Memphis, TN",11.32,2
+SKU-01170,Holiday Decor,"Memphis, TN",9.82,3
+SKU-01171,Outdoor & Garden,"Memphis, TN",14.59,2
+SKU-01172,Kitchen,"Dallas, TX",27.95,2
+SKU-01173,Electronics,"Dallas, TX",14.78,2
+SKU-01174,Outdoor & Garden,"Dallas, TX",58.99,2
+SKU-01175,Kitchen,"Reno, NV",33.65,2
+SKU-01176,Electronics,"Dallas, TX",26.9,2
+SKU-01177,Heating & Cooling,"Memphis, TN",56.46,4
+SKU-01178,Heating & Cooling,"Columbus, OH",7.65,4
+SKU-01179,Office Supplies,"Reno, NV",22.43,2
+SKU-01180,Holiday Decor,"Dallas, TX",37.75,3
+SKU-01181,Outdoor & Garden,"Memphis, TN",38.58,3
+SKU-01182,Office Supplies,"Dallas, TX",14.28,1
+SKU-01183,Electronics,"Columbus, OH",7.69,2
+SKU-01184,Kitchen,"Dallas, TX",4.55,3
+SKU-01185,Holiday Decor,"Columbus, OH",29.8,3
+SKU-01186,Electronics,"Columbus, OH",18.75,3
+SKU-01187,Outdoor & Garden,"Memphis, TN",17.46,2
+SKU-01188,Heating & Cooling,"Memphis, TN",23.13,2
+SKU-01189,Electronics,"Columbus, OH",19.3,2
+SKU-01190,Heating & Cooling,"Columbus, OH",13.4,3
+SKU-01191,Cleaning,"Dallas, TX",36.58,2
+SKU-01192,Heating & Cooling,"Reno, NV",6.85,3
+SKU-01193,Heating & Cooling,"Columbus, OH",8.19,1
+SKU-01194,Cleaning,"Dallas, TX",7.08,3
+SKU-01195,Kitchen,"Memphis, TN",15.27,1
+SKU-01196,Holiday Decor,"Memphis, TN",33.06,1
+SKU-01197,Heating & Cooling,"Dallas, TX",10.91,2
+SKU-01198,Electronics,"Columbus, OH",22.57,3
+SKU-01199,Office Supplies,"Columbus, OH",42.5,2
+SKU-01200,Outdoor & Garden,"Columbus, OH",82.54,1
+SKU-01201,Cleaning,"Dallas, TX",39.77,2
+SKU-01202,Office Supplies,"Reno, NV",13.51,3
+SKU-01203,Heating & Cooling,"Memphis, TN",6.12,1
+SKU-01204,Cleaning,"Memphis, TN",2.74,2
+SKU-01205,Office Supplies,"Dallas, TX",12.68,2
+SKU-01206,Office Supplies,"Columbus, OH",22.1,1
+SKU-01207,Cleaning,"Columbus, OH",14.31,3
+SKU-01208,Holiday Decor,"Dallas, TX",95.78,2
+SKU-01209,Outdoor & Garden,"Memphis, TN",7.25,2
+SKU-01210,Cleaning,"Memphis, TN",12.46,2
+SKU-01211,Heating & Cooling,"Reno, NV",3.26,2
+SKU-01212,Office Supplies,"Columbus, OH",50.75,3
+SKU-01213,Office Supplies,"Memphis, TN",12.47,1
+SKU-01214,Electronics,"Columbus, OH",4.76,3
+SKU-01215,Outdoor & Garden,"Reno, NV",17.61,3
+SKU-01216,Heating & Cooling,"Reno, NV",64.28,1
+SKU-01217,Holiday Decor,"Columbus, OH",96.74,2
+SKU-01218,Kitchen,"Dallas, TX",16.45,1
+SKU-01219,Heating & Cooling,"Memphis, TN",33.06,1
+SKU-01220,Kitchen,"Dallas, TX",14.29,2
+SKU-01221,Heating & Cooling,"Dallas, TX",16.79,2
+SKU-01222,Electronics,"Dallas, TX",13.23,2
+SKU-01223,Electronics,"Columbus, OH",70.05,1
+SKU-01224,Outdoor & Garden,"Dallas, TX",11.45,3
+SKU-01225,Kitchen,"Columbus, OH",3.99,2
+SKU-01226,Cleaning,"Dallas, TX",8.15,3
+SKU-01227,Holiday Decor,"Memphis, TN",12.26,2
+SKU-01228,Kitchen,"Memphis, TN",22.98,2
+SKU-01229,Cleaning,"Dallas, TX",12.75,1
+SKU-01230,Electronics,"Reno, NV",23.28,2
+SKU-01231,Kitchen,"Reno, NV",23.61,2
+SKU-01232,Kitchen,"Reno, NV",14.86,2
+SKU-01233,Outdoor & Garden,"Reno, NV",34.14,2
+SKU-01234,Office Supplies,"Reno, NV",9.56,1
+SKU-01235,Cleaning,"Reno, NV",8.87,3
+SKU-01236,Cleaning,"Dallas, TX",42.13,1
+SKU-01237,Holiday Decor,"Memphis, TN",21.0,2
+SKU-01238,Heating & Cooling,"Dallas, TX",2.0,2
+SKU-01239,Kitchen,"Dallas, TX",13.98,2
+SKU-01240,Outdoor & Garden,"Columbus, OH",31.06,1
+SKU-01241,Heating & Cooling,"Columbus, OH",64.36,3
+SKU-01242,Cleaning,"Reno, NV",34.29,1
+SKU-01243,Kitchen,"Dallas, TX",25.86,3
+SKU-01244,Cleaning,"Reno, NV",45.38,2
+SKU-01245,Cleaning,"Memphis, TN",44.7,1
+SKU-01246,Cleaning,"Memphis, TN",49.87,1
+SKU-01247,Holiday Decor,"Columbus, OH",8.1,2
+SKU-01248,Office Supplies,"Reno, NV",18.63,3
+SKU-01249,Kitchen,"Reno, NV",6.02,2
+SKU-01250,Cleaning,"Dallas, TX",46.49,2
+SKU-01251,Holiday Decor,"Dallas, TX",11.7,3
+SKU-01252,Kitchen,"Memphis, TN",8.9,1
+SKU-01253,Heating & Cooling,"Memphis, TN",83.98,4
+SKU-01254,Holiday Decor,"Dallas, TX",8.43,1
+SKU-01255,Kitchen,"Reno, NV",14.45,3
+SKU-01256,Cleaning,"Reno, NV",19.8,3
+SKU-01257,Outdoor & Garden,"Reno, NV",17.1,2
+SKU-01258,Electronics,"Dallas, TX",48.73,3
+SKU-01259,Cleaning,"Columbus, OH",31.98,2
+SKU-01260,Holiday Decor,"Columbus, OH",8.95,3
+SKU-01261,Kitchen,"Columbus, OH",37.1,2
+SKU-01262,Heating & Cooling,"Dallas, TX",15.74,2
+SKU-01263,Outdoor & Garden,"Dallas, TX",12.54,3
+SKU-01264,Kitchen,"Memphis, TN",31.36,1
+SKU-01265,Electronics,"Dallas, TX",27.66,1
+SKU-01266,Electronics,"Columbus, OH",21.86,1
+SKU-01267,Outdoor & Garden,"Memphis, TN",9.98,3
+SKU-01268,Kitchen,"Dallas, TX",20.93,3
+SKU-01269,Outdoor & Garden,"Reno, NV",7.49,2
+SKU-01270,Electronics,"Memphis, TN",35.65,3
+SKU-01271,Holiday Decor,"Columbus, OH",15.51,2
+SKU-01272,Electronics,"Columbus, OH",18.13,2
+SKU-01273,Office Supplies,"Columbus, OH",33.73,3
+SKU-01274,Kitchen,"Columbus, OH",16.63,3
+SKU-01275,Outdoor & Garden,"Reno, NV",28.37,3
+SKU-01276,Kitchen,"Memphis, TN",11.02,1
+SKU-01277,Kitchen,"Columbus, OH",24.26,2
+SKU-01278,Heating & Cooling,"Memphis, TN",40.49,3
+SKU-01279,Office Supplies,"Dallas, TX",4.51,2
+SKU-01280,Holiday Decor,"Reno, NV",13.56,3
+SKU-01281,Outdoor & Garden,"Reno, NV",20.95,2
+SKU-01282,Cleaning,"Columbus, OH",16.92,2
+SKU-01283,Kitchen,"Reno, NV",27.98,2
+SKU-01284,Holiday Decor,"Memphis, TN",48.06,2
+SKU-01285,Holiday Decor,"Memphis, TN",20.79,3
+SKU-01286,Heating & Cooling,"Reno, NV",27.83,1
+SKU-01287,Cleaning,"Columbus, OH",26.78,1
+SKU-01288,Outdoor & Garden,"Dallas, TX",42.7,3
+SKU-01289,Office Supplies,"Dallas, TX",35.26,1
+SKU-01290,Heating & Cooling,"Reno, NV",64.14,2
+SKU-01291,Outdoor & Garden,"Reno, NV",46.48,3
+SKU-01292,Kitchen,"Reno, NV",12.08,3
+SKU-01293,Heating & Cooling,"Memphis, TN",24.1,3
+SKU-01294,Electronics,"Memphis, TN",42.19,2
+SKU-01295,Kitchen,"Dallas, TX",21.81,4
+SKU-01296,Holiday Decor,"Dallas, TX",2.17,2
+SKU-01297,Electronics,"Memphis, TN",81.44,4
+SKU-01298,Cleaning,"Reno, NV",27.8,2
+SKU-01299,Office Supplies,"Dallas, TX",24.74,2
+SKU-01300,Outdoor & Garden,"Reno, NV",25.44,2
+SKU-01301,Outdoor & Garden,"Reno, NV",10.3,3
+SKU-01302,Cleaning,"Columbus, OH",20.07,3
+SKU-01303,Office Supplies,"Reno, NV",14.87,1
+SKU-01304,Electronics,"Columbus, OH",10.23,1
+SKU-01305,Office Supplies,"Memphis, TN",22.08,3
+SKU-01306,Office Supplies,"Reno, NV",27.2,1
+SKU-01307,Cleaning,"Columbus, OH",47.35,1
+SKU-01308,Office Supplies,"Memphis, TN",24.8,2
+SKU-01309,Office Supplies,"Columbus, OH",17.77,3
+SKU-01310,Electronics,"Columbus, OH",31.56,2
+SKU-01311,Heating & Cooling,"Dallas, TX",46.62,2
+SKU-01312,Heating & Cooling,"Columbus, OH",43.65,3
+SKU-01313,Electronics,"Reno, NV",16.73,3
+SKU-01314,Electronics,"Dallas, TX",21.58,3
+SKU-01315,Electronics,"Dallas, TX",16.0,3
+SKU-01316,Electronics,"Columbus, OH",110.49,3
+SKU-01317,Outdoor & Garden,"Columbus, OH",44.24,1
+SKU-01318,Electronics,"Dallas, TX",53.38,2
+SKU-01319,Heating & Cooling,"Columbus, OH",9.22,2
+SKU-01320,Electronics,"Memphis, TN",27.13,1
+SKU-01321,Kitchen,"Dallas, TX",61.79,2
+SKU-01322,Office Supplies,"Dallas, TX",7.44,4
+SKU-01323,Office Supplies,"Dallas, TX",18.74,2
+SKU-01324,Kitchen,"Memphis, TN",4.39,1
+SKU-01325,Kitchen,"Reno, NV",223.21,3
+SKU-01326,Office Supplies,"Columbus, OH",24.47,2
+SKU-01327,Outdoor & Garden,"Reno, NV",13.56,2
+SKU-01328,Holiday Decor,"Reno, NV",41.57,3
+SKU-01329,Heating & Cooling,"Reno, NV",14.88,1
+SKU-01330,Electronics,"Memphis, TN",34.28,1
+SKU-01331,Cleaning,"Columbus, OH",14.12,3
+SKU-01332,Outdoor & Garden,"Reno, NV",50.97,2
+SKU-01333,Kitchen,"Columbus, OH",12.13,2
+SKU-01334,Heating & Cooling,"Memphis, TN",23.08,4
+SKU-01335,Office Supplies,"Dallas, TX",9.12,1
+SKU-01336,Electronics,"Memphis, TN",23.39,3
+SKU-01337,Kitchen,"Reno, NV",18.71,3
+SKU-01338,Electronics,"Dallas, TX",7.52,3
+SKU-01339,Holiday Decor,"Memphis, TN",86.5,1
+SKU-01340,Heating & Cooling,"Dallas, TX",17.5,2
+SKU-01341,Cleaning,"Columbus, OH",20.37,2
+SKU-01342,Electronics,"Reno, NV",43.23,4
+SKU-01343,Kitchen,"Memphis, TN",9.58,1
+SKU-01344,Cleaning,"Columbus, OH",8.63,1
+SKU-01345,Holiday Decor,"Dallas, TX",12.12,1
+SKU-01346,Cleaning,"Memphis, TN",48.07,2
+SKU-01347,Heating & Cooling,"Columbus, OH",9.39,2
+SKU-01348,Kitchen,"Memphis, TN",163.37,3
+SKU-01349,Cleaning,"Dallas, TX",24.92,2
+SKU-01350,Holiday Decor,"Columbus, OH",27.91,2
+SKU-01351,Heating & Cooling,"Columbus, OH",30.29,2
+SKU-01352,Outdoor & Garden,"Dallas, TX",12.53,2
+SKU-01353,Office Supplies,"Columbus, OH",20.19,2
+SKU-01354,Holiday Decor,"Columbus, OH",12.8,2
+SKU-01355,Kitchen,"Reno, NV",19.26,2
+SKU-01356,Holiday Decor,"Memphis, TN",17.21,2
+SKU-01357,Kitchen,"Memphis, TN",64.73,2
+SKU-01358,Outdoor & Garden,"Columbus, OH",24.39,3
+SKU-01359,Electronics,"Dallas, TX",21.19,2
+SKU-01360,Outdoor & Garden,"Dallas, TX",18.3,3
+SKU-01361,Holiday Decor,"Columbus, OH",11.52,3
+SKU-01362,Heating & Cooling,"Memphis, TN",9.94,1
+SKU-01363,Cleaning,"Dallas, TX",17.49,1
+SKU-01364,Office Supplies,"Dallas, TX",55.7,2
+SKU-01365,Cleaning,"Reno, NV",30.66,1
+SKU-01366,Cleaning,"Columbus, OH",12.68,1
+SKU-01367,Kitchen,"Reno, NV",11.14,1
+SKU-01368,Kitchen,"Columbus, OH",16.24,3
+SKU-01369,Office Supplies,"Memphis, TN",46.8,2
+SKU-01370,Office Supplies,"Dallas, TX",45.95,1
+SKU-01371,Cleaning,"Dallas, TX",15.09,2
+SKU-01372,Cleaning,"Dallas, TX",12.68,2
+SKU-01373,Office Supplies,"Memphis, TN",30.29,2
+SKU-01374,Cleaning,"Dallas, TX",11.2,3
+SKU-01375,Outdoor & Garden,"Memphis, TN",16.86,2
+SKU-01376,Office Supplies,"Dallas, TX",73.32,1
+SKU-01377,Kitchen,"Dallas, TX",12.39,2
+SKU-01378,Kitchen,"Reno, NV",22.5,2
+SKU-01379,Holiday Decor,"Columbus, OH",20.24,3
+SKU-01380,Electronics,"Columbus, OH",42.23,1
+SKU-01381,Outdoor & Garden,"Columbus, OH",24.92,2
+SKU-01382,Outdoor & Garden,"Dallas, TX",6.69,1
+SKU-01383,Office Supplies,"Dallas, TX",8.91,3
+SKU-01384,Kitchen,"Memphis, TN",31.85,2
+SKU-01385,Holiday Decor,"Dallas, TX",19.52,3
+SKU-01386,Cleaning,"Memphis, TN",13.91,3
+SKU-01387,Kitchen,"Dallas, TX",7.0,3
+SKU-01388,Holiday Decor,"Reno, NV",25.11,2
+SKU-01389,Holiday Decor,"Reno, NV",14.18,2
+SKU-01390,Cleaning,"Dallas, TX",35.38,3
+SKU-01391,Office Supplies,"Dallas, TX",26.22,2
+SKU-01392,Cleaning,"Columbus, OH",9.94,1
+SKU-01393,Heating & Cooling,"Reno, NV",7.49,3
+SKU-01394,Cleaning,"Memphis, TN",13.05,2
+SKU-01395,Kitchen,"Dallas, TX",27.06,2
+SKU-01396,Office Supplies,"Memphis, TN",35.21,2
+SKU-01397,Electronics,"Dallas, TX",4.39,2
+SKU-01398,Cleaning,"Reno, NV",59.56,3
+SKU-01399,Electronics,"Dallas, TX",24.87,4
+SKU-01400,Kitchen,"Columbus, OH",15.63,3
+SKU-01401,Holiday Decor,"Dallas, TX",4.27,2
+SKU-01402,Holiday Decor,"Memphis, TN",8.89,3
+SKU-01403,Electronics,"Columbus, OH",50.56,2
+SKU-01404,Outdoor & Garden,"Reno, NV",21.2,2
+SKU-01405,Electronics,"Reno, NV",21.71,1
+SKU-01406,Electronics,"Reno, NV",15.36,4
+SKU-01407,Cleaning,"Memphis, TN",13.57,2
+SKU-01408,Office Supplies,"Columbus, OH",15.44,2
+SKU-01409,Kitchen,"Memphis, TN",40.66,3
+SKU-01410,Holiday Decor,"Dallas, TX",39.67,2
+SKU-01411,Heating & Cooling,"Columbus, OH",33.34,3
+SKU-01412,Heating & Cooling,"Memphis, TN",16.7,3
+SKU-01413,Electronics,"Reno, NV",27.7,1
+SKU-01414,Holiday Decor,"Dallas, TX",69.46,2
+SKU-01415,Cleaning,"Columbus, OH",40.5,4
+SKU-01416,Kitchen,"Columbus, OH",59.65,1
+SKU-01417,Electronics,"Dallas, TX",6.78,2
+SKU-01418,Office Supplies,"Memphis, TN",4.29,2
+SKU-01419,Office Supplies,"Memphis, TN",38.71,2
+SKU-01420,Holiday Decor,"Reno, NV",18.28,2
+SKU-01421,Kitchen,"Memphis, TN",1.16,2
+SKU-01422,Outdoor & Garden,"Reno, NV",37.53,2
+SKU-01423,Electronics,"Dallas, TX",49.58,2
+SKU-01424,Electronics,"Columbus, OH",26.66,2
+SKU-01425,Outdoor & Garden,"Memphis, TN",23.0,2
+SKU-01426,Outdoor & Garden,"Memphis, TN",6.08,1
+SKU-01427,Electronics,"Reno, NV",48.79,1
+SKU-01428,Electronics,"Dallas, TX",154.37,3
+SKU-01429,Office Supplies,"Memphis, TN",163.46,4
+SKU-01430,Outdoor & Garden,"Memphis, TN",21.34,3
+SKU-01431,Outdoor & Garden,"Reno, NV",23.28,3
+SKU-01432,Office Supplies,"Columbus, OH",38.68,1
+SKU-01433,Electronics,"Columbus, OH",8.22,3
+SKU-01434,Cleaning,"Dallas, TX",13.4,4
+SKU-01435,Outdoor & Garden,"Reno, NV",36.3,4
+SKU-01436,Kitchen,"Dallas, TX",25.94,1
+SKU-01437,Cleaning,"Memphis, TN",13.49,1
+SKU-01438,Kitchen,"Memphis, TN",19.22,2
+SKU-01439,Office Supplies,"Reno, NV",7.84,1
+SKU-01440,Outdoor & Garden,"Columbus, OH",15.14,4
+SKU-01441,Cleaning,"Memphis, TN",50.96,1
+SKU-01442,Electronics,"Columbus, OH",12.5,2
+SKU-01443,Office Supplies,"Reno, NV",11.55,4
+SKU-01444,Kitchen,"Columbus, OH",14.69,4
+SKU-01445,Outdoor & Garden,"Columbus, OH",7.94,2
+SKU-01446,Electronics,"Memphis, TN",35.38,2
+SKU-01447,Holiday Decor,"Reno, NV",6.01,2
+SKU-01448,Electronics,"Columbus, OH",9.74,2
+SKU-01449,Heating & Cooling,"Memphis, TN",25.24,1
+SKU-01450,Cleaning,"Reno, NV",4.13,3
+SKU-01451,Cleaning,"Reno, NV",69.92,1
+SKU-01452,Cleaning,"Reno, NV",60.15,2
+SKU-01453,Heating & Cooling,"Dallas, TX",21.48,4
+SKU-01454,Electronics,"Reno, NV",56.27,1
+SKU-01455,Holiday Decor,"Columbus, OH",26.44,3
+SKU-01456,Cleaning,"Reno, NV",34.68,2
+SKU-01457,Outdoor & Garden,"Reno, NV",52.71,2
+SKU-01458,Kitchen,"Columbus, OH",124.46,2
+SKU-01459,Heating & Cooling,"Memphis, TN",25.71,2
+SKU-01460,Office Supplies,"Memphis, TN",143.83,2
+SKU-01461,Cleaning,"Columbus, OH",52.51,3
+SKU-01462,Office Supplies,"Reno, NV",78.65,1
+SKU-01463,Outdoor & Garden,"Memphis, TN",22.35,3
+SKU-01464,Kitchen,"Memphis, TN",29.57,3
+SKU-01465,Holiday Decor,"Memphis, TN",132.38,3
+SKU-01466,Kitchen,"Dallas, TX",13.23,4
+SKU-01467,Kitchen,"Columbus, OH",8.22,3
+SKU-01468,Outdoor & Garden,"Reno, NV",138.07,2
+SKU-01469,Heating & Cooling,"Dallas, TX",4.16,1
+SKU-01470,Heating & Cooling,"Reno, NV",46.56,2
+SKU-01471,Kitchen,"Dallas, TX",12.31,4
+SKU-01472,Holiday Decor,"Dallas, TX",18.17,3
+SKU-01473,Outdoor & Garden,"Reno, NV",4.91,2
+SKU-01474,Holiday Decor,"Reno, NV",17.82,3
+SKU-01475,Electronics,"Dallas, TX",6.94,3
+SKU-01476,Kitchen,"Memphis, TN",19.64,3
+SKU-01477,Holiday Decor,"Dallas, TX",29.44,1
+SKU-01478,Electronics,"Memphis, TN",6.39,1
+SKU-01479,Kitchen,"Memphis, TN",45.29,3
+SKU-01480,Heating & Cooling,"Memphis, TN",43.02,4
+SKU-01481,Heating & Cooling,"Dallas, TX",3.68,1
+SKU-01482,Cleaning,"Columbus, OH",13.65,2
+SKU-01483,Holiday Decor,"Reno, NV",10.87,4
+SKU-01484,Holiday Decor,"Memphis, TN",363.86,2
+SKU-01485,Heating & Cooling,"Memphis, TN",20.61,1
+SKU-01486,Cleaning,"Columbus, OH",6.54,2
+SKU-01487,Heating & Cooling,"Reno, NV",23.62,1
+SKU-01488,Outdoor & Garden,"Dallas, TX",7.07,3
+SKU-01489,Kitchen,"Columbus, OH",11.03,2
+SKU-01490,Kitchen,"Dallas, TX",59.63,3
+SKU-01491,Kitchen,"Memphis, TN",20.35,2
+SKU-01492,Office Supplies,"Columbus, OH",22.46,3
+SKU-01493,Heating & Cooling,"Reno, NV",50.36,2
+SKU-01494,Cleaning,"Columbus, OH",103.59,3
+SKU-01495,Electronics,"Reno, NV",27.05,2
+SKU-01496,Outdoor & Garden,"Dallas, TX",8.4,3
+SKU-01497,Holiday Decor,"Columbus, OH",19.58,3
+SKU-01498,Office Supplies,"Memphis, TN",26.55,1
+SKU-01499,Holiday Decor,"Dallas, TX",18.26,3
+SKU-01500,Electronics,"Reno, NV",35.51,2
+SKU-01501,Electronics,"Dallas, TX",11.29,2
+SKU-01502,Kitchen,"Columbus, OH",93.43,2
+SKU-01503,Holiday Decor,"Reno, NV",31.18,2
+SKU-01504,Heating & Cooling,"Reno, NV",5.48,2
+SKU-01505,Cleaning,"Columbus, OH",20.89,1
+SKU-01506,Cleaning,"Memphis, TN",37.5,3
+SKU-01507,Electronics,"Memphis, TN",29.44,1
+SKU-01508,Heating & Cooling,"Reno, NV",74.34,1
+SKU-01509,Kitchen,"Reno, NV",8.88,2
+SKU-01510,Outdoor & Garden,"Reno, NV",5.76,1
+SKU-01511,Electronics,"Memphis, TN",41.72,3
+SKU-01512,Outdoor & Garden,"Reno, NV",14.51,2
+SKU-01513,Cleaning,"Columbus, OH",15.21,2
+SKU-01514,Cleaning,"Dallas, TX",41.34,1
+SKU-01515,Office Supplies,"Columbus, OH",9.23,3
+SKU-01516,Cleaning,"Reno, NV",6.82,3
+SKU-01517,Outdoor & Garden,"Columbus, OH",8.01,1
+SKU-01518,Electronics,"Dallas, TX",36.6,4
+SKU-01519,Holiday Decor,"Memphis, TN",18.0,3
+SKU-01520,Cleaning,"Reno, NV",11.07,1
+SKU-01521,Outdoor & Garden,"Dallas, TX",3.69,3
+SKU-01522,Electronics,"Dallas, TX",35.67,3
+SKU-01523,Heating & Cooling,"Memphis, TN",8.42,2
+SKU-01524,Electronics,"Reno, NV",34.64,2
+SKU-01525,Holiday Decor,"Columbus, OH",14.32,3
+SKU-01526,Office Supplies,"Memphis, TN",25.7,1
+SKU-01527,Kitchen,"Reno, NV",11.27,2
+SKU-01528,Kitchen,"Dallas, TX",26.66,2
+SKU-01529,Office Supplies,"Columbus, OH",3.63,1
+SKU-01530,Electronics,"Dallas, TX",10.67,3
+SKU-01531,Kitchen,"Columbus, OH",31.15,1
+SKU-01532,Office Supplies,"Memphis, TN",68.58,1
+SKU-01533,Outdoor & Garden,"Memphis, TN",29.82,3
+SKU-01534,Heating & Cooling,"Dallas, TX",11.42,1
+SKU-01535,Office Supplies,"Dallas, TX",12.01,3
+SKU-01536,Electronics,"Columbus, OH",21.78,2
+SKU-01537,Office Supplies,"Dallas, TX",7.54,2
+SKU-01538,Outdoor & Garden,"Columbus, OH",47.22,2
+SKU-01539,Heating & Cooling,"Dallas, TX",105.42,3
+SKU-01540,Kitchen,"Reno, NV",13.24,3
+SKU-01541,Outdoor & Garden,"Memphis, TN",3.25,2
+SKU-01542,Electronics,"Reno, NV",10.59,3
+SKU-01543,Heating & Cooling,"Memphis, TN",17.09,4
+SKU-01544,Cleaning,"Dallas, TX",12.7,3
+SKU-01545,Cleaning,"Reno, NV",55.48,2
+SKU-01546,Kitchen,"Columbus, OH",46.19,1
+SKU-01547,Kitchen,"Columbus, OH",10.28,2
+SKU-01548,Office Supplies,"Memphis, TN",53.75,2
+SKU-01549,Heating & Cooling,"Memphis, TN",80.07,1
+SKU-01550,Heating & Cooling,"Columbus, OH",5.13,2
+SKU-01551,Office Supplies,"Columbus, OH",16.62,2
+SKU-01552,Office Supplies,"Memphis, TN",22.37,2
+SKU-01553,Electronics,"Dallas, TX",65.16,1
+SKU-01554,Cleaning,"Memphis, TN",5.64,2
+SKU-01555,Electronics,"Reno, NV",15.52,2
+SKU-01556,Office Supplies,"Reno, NV",11.42,2
+SKU-01557,Office Supplies,"Memphis, TN",9.83,1
+SKU-01558,Cleaning,"Columbus, OH",17.09,4
+SKU-01559,Office Supplies,"Memphis, TN",37.27,2
+SKU-01560,Electronics,"Dallas, TX",33.84,1
+SKU-01561,Office Supplies,"Reno, NV",59.96,2
+SKU-01562,Kitchen,"Columbus, OH",13.39,1
+SKU-01563,Electronics,"Reno, NV",22.72,2
+SKU-01564,Kitchen,"Dallas, TX",31.06,1
+SKU-01565,Holiday Decor,"Columbus, OH",66.48,3
+SKU-01566,Cleaning,"Columbus, OH",9.64,1
+SKU-01567,Electronics,"Dallas, TX",20.47,2
+SKU-01568,Office Supplies,"Reno, NV",9.07,2
+SKU-01569,Cleaning,"Dallas, TX",27.73,2
+SKU-01570,Holiday Decor,"Memphis, TN",5.68,4
+SKU-01571,Office Supplies,"Dallas, TX",7.65,1
+SKU-01572,Cleaning,"Dallas, TX",20.57,3
+SKU-01573,Heating & Cooling,"Reno, NV",8.12,2
+SKU-01574,Cleaning,"Dallas, TX",26.03,3
+SKU-01575,Electronics,"Reno, NV",10.15,2
+SKU-01576,Electronics,"Columbus, OH",3.05,3
+SKU-01577,Heating & Cooling,"Dallas, TX",11.15,3
+SKU-01578,Outdoor & Garden,"Memphis, TN",48.21,2
+SKU-01579,Holiday Decor,"Reno, NV",27.66,4
+SKU-01580,Office Supplies,"Columbus, OH",31.65,3
+SKU-01581,Office Supplies,"Reno, NV",2.12,3
+SKU-01582,Outdoor & Garden,"Reno, NV",13.12,1
+SKU-01583,Kitchen,"Dallas, TX",32.47,3
+SKU-01584,Office Supplies,"Memphis, TN",16.2,2
+SKU-01585,Holiday Decor,"Dallas, TX",38.8,2
+SKU-01586,Office Supplies,"Dallas, TX",30.07,1
+SKU-01587,Office Supplies,"Dallas, TX",12.8,2
+SKU-01588,Heating & Cooling,"Memphis, TN",43.94,4
+SKU-01589,Cleaning,"Columbus, OH",68.07,1
+SKU-01590,Electronics,"Columbus, OH",37.35,1
+SKU-01591,Holiday Decor,"Memphis, TN",34.08,1
+SKU-01592,Cleaning,"Columbus, OH",7.6,2
+SKU-01593,Outdoor & Garden,"Dallas, TX",22.82,1
+SKU-01594,Holiday Decor,"Columbus, OH",25.12,1
+SKU-01595,Office Supplies,"Reno, NV",9.05,1
+SKU-01596,Cleaning,"Columbus, OH",15.33,2
+SKU-01597,Holiday Decor,"Reno, NV",11.82,3
+SKU-01598,Heating & Cooling,"Reno, NV",53.75,4
+SKU-01599,Electronics,"Memphis, TN",8.84,1
+SKU-01600,Heating & Cooling,"Reno, NV",23.78,2
+SKU-01601,Heating & Cooling,"Memphis, TN",19.35,3
+SKU-01602,Cleaning,"Memphis, TN",30.92,1
+SKU-01603,Outdoor & Garden,"Memphis, TN",19.28,3
+SKU-01604,Kitchen,"Columbus, OH",9.76,4
+SKU-01605,Office Supplies,"Memphis, TN",24.47,2
+SKU-01606,Cleaning,"Columbus, OH",96.48,4
+SKU-01607,Cleaning,"Columbus, OH",29.26,2
+SKU-01608,Holiday Decor,"Dallas, TX",46.65,2
+SKU-01609,Heating & Cooling,"Memphis, TN",5.51,1
+SKU-01610,Heating & Cooling,"Dallas, TX",86.18,3
+SKU-01611,Cleaning,"Columbus, OH",53.07,2
+SKU-01612,Office Supplies,"Memphis, TN",18.38,2
+SKU-01613,Cleaning,"Columbus, OH",35.5,3
+SKU-01614,Cleaning,"Reno, NV",81.14,3
+SKU-01615,Electronics,"Reno, NV",19.13,3
+SKU-01616,Cleaning,"Memphis, TN",8.29,2
+SKU-01617,Electronics,"Dallas, TX",39.04,2
+SKU-01618,Electronics,"Columbus, OH",16.55,1
+SKU-01619,Electronics,"Dallas, TX",30.38,3
+SKU-01620,Electronics,"Reno, NV",15.5,3
+SKU-01621,Holiday Decor,"Dallas, TX",5.83,1
+SKU-01622,Holiday Decor,"Columbus, OH",13.67,1
+SKU-01623,Kitchen,"Columbus, OH",30.81,2
+SKU-01624,Cleaning,"Memphis, TN",8.17,2
+SKU-01625,Heating & Cooling,"Memphis, TN",75.09,2
+SKU-01626,Electronics,"Reno, NV",3.9,2
+SKU-01627,Holiday Decor,"Dallas, TX",9.78,2
+SKU-01628,Heating & Cooling,"Columbus, OH",24.83,2
+SKU-01629,Holiday Decor,"Dallas, TX",23.33,2
+SKU-01630,Outdoor & Garden,"Reno, NV",38.13,3
+SKU-01631,Holiday Decor,"Columbus, OH",22.86,3
+SKU-01632,Outdoor & Garden,"Dallas, TX",74.08,3
+SKU-01633,Cleaning,"Memphis, TN",13.65,4
+SKU-01634,Cleaning,"Reno, NV",32.53,3
+SKU-01635,Kitchen,"Columbus, OH",11.76,2
+SKU-01636,Cleaning,"Columbus, OH",51.13,4
+SKU-01637,Heating & Cooling,"Columbus, OH",17.1,3
+SKU-01638,Heating & Cooling,"Memphis, TN",15.76,3
+SKU-01639,Electronics,"Memphis, TN",19.98,3
+SKU-01640,Electronics,"Dallas, TX",9.65,4
+SKU-01641,Heating & Cooling,"Reno, NV",14.85,2
+SKU-01642,Heating & Cooling,"Memphis, TN",5.55,1
+SKU-01643,Outdoor & Garden,"Dallas, TX",15.73,3
+SKU-01644,Cleaning,"Memphis, TN",18.97,3
+SKU-01645,Kitchen,"Memphis, TN",33.79,2
+SKU-01646,Heating & Cooling,"Memphis, TN",14.31,2
+SKU-01647,Kitchen,"Reno, NV",7.11,1
+SKU-01648,Cleaning,"Memphis, TN",19.4,2
+SKU-01649,Holiday Decor,"Memphis, TN",12.39,4
+SKU-01650,Outdoor & Garden,"Reno, NV",9.59,1
+SKU-01651,Heating & Cooling,"Columbus, OH",80.94,3
+SKU-01652,Kitchen,"Columbus, OH",16.57,3
+SKU-01653,Office Supplies,"Reno, NV",205.72,2
+SKU-01654,Holiday Decor,"Dallas, TX",15.03,3
+SKU-01655,Office Supplies,"Columbus, OH",8.56,4
+SKU-01656,Kitchen,"Columbus, OH",16.47,4
+SKU-01657,Electronics,"Reno, NV",10.35,3
+SKU-01658,Electronics,"Reno, NV",36.87,2
+SKU-01659,Kitchen,"Dallas, TX",13.38,4
+SKU-01660,Holiday Decor,"Dallas, TX",20.66,3
+SKU-01661,Holiday Decor,"Columbus, OH",38.6,4
+SKU-01662,Electronics,"Dallas, TX",18.69,1
+SKU-01663,Holiday Decor,"Memphis, TN",23.78,3
+SKU-01664,Office Supplies,"Memphis, TN",12.64,4
+SKU-01665,Electronics,"Memphis, TN",43.12,1
+SKU-01666,Holiday Decor,"Memphis, TN",78.66,2
+SKU-01667,Cleaning,"Reno, NV",17.28,1
+SKU-01668,Heating & Cooling,"Memphis, TN",9.36,2
+SKU-01669,Holiday Decor,"Columbus, OH",22.63,2
+SKU-01670,Outdoor & Garden,"Columbus, OH",82.9,3
+SKU-01671,Cleaning,"Reno, NV",17.55,2
+SKU-01672,Outdoor & Garden,"Columbus, OH",66.76,3
+SKU-01673,Cleaning,"Reno, NV",10.28,2
+SKU-01674,Cleaning,"Columbus, OH",18.0,2
+SKU-01675,Heating & Cooling,"Reno, NV",47.44,2
+SKU-01676,Outdoor & Garden,"Columbus, OH",25.83,2
+SKU-01677,Electronics,"Columbus, OH",14.49,4
+SKU-01678,Kitchen,"Memphis, TN",84.28,2
+SKU-01679,Kitchen,"Columbus, OH",20.13,4
+SKU-01680,Kitchen,"Columbus, OH",22.9,3
+SKU-01681,Cleaning,"Memphis, TN",16.95,4
+SKU-01682,Kitchen,"Reno, NV",10.51,3
+SKU-01683,Cleaning,"Memphis, TN",24.08,3
+SKU-01684,Office Supplies,"Columbus, OH",58.02,2
+SKU-01685,Outdoor & Garden,"Dallas, TX",18.75,2
+SKU-01686,Outdoor & Garden,"Reno, NV",56.11,2
+SKU-01687,Cleaning,"Columbus, OH",10.37,3
+SKU-01688,Heating & Cooling,"Columbus, OH",24.44,2
+SKU-01689,Outdoor & Garden,"Dallas, TX",35.02,3
+SKU-01690,Kitchen,"Memphis, TN",31.19,3
+SKU-01691,Heating & Cooling,"Reno, NV",17.86,3
+SKU-01692,Electronics,"Reno, NV",4.39,2
+SKU-01693,Holiday Decor,"Reno, NV",18.3,4
+SKU-01694,Office Supplies,"Dallas, TX",42.38,2
+SKU-01695,Office Supplies,"Columbus, OH",34.32,2
+SKU-01696,Holiday Decor,"Memphis, TN",18.92,3
+SKU-01697,Kitchen,"Dallas, TX",61.45,1
+SKU-01698,Cleaning,"Columbus, OH",8.73,2
+SKU-01699,Heating & Cooling,"Memphis, TN",28.88,2
+SKU-01700,Outdoor & Garden,"Memphis, TN",78.2,1
+SKU-01701,Cleaning,"Reno, NV",73.22,3
+SKU-01702,Kitchen,"Dallas, TX",100.44,2
+SKU-01703,Office Supplies,"Reno, NV",7.65,1
+SKU-01704,Electronics,"Columbus, OH",14.91,2
+SKU-01705,Holiday Decor,"Dallas, TX",23.42,4
+SKU-01706,Office Supplies,"Memphis, TN",39.62,2
+SKU-01707,Electronics,"Memphis, TN",7.93,2
+SKU-01708,Holiday Decor,"Reno, NV",26.13,1
+SKU-01709,Electronics,"Reno, NV",10.57,1
+SKU-01710,Holiday Decor,"Memphis, TN",18.94,3
+SKU-01711,Cleaning,"Columbus, OH",5.66,3
+SKU-01712,Kitchen,"Columbus, OH",34.16,3
+SKU-01713,Cleaning,"Columbus, OH",4.42,4
+SKU-01714,Electronics,"Columbus, OH",28.17,3
+SKU-01715,Heating & Cooling,"Columbus, OH",7.52,1
+SKU-01716,Cleaning,"Dallas, TX",10.78,2
+SKU-01717,Holiday Decor,"Columbus, OH",33.08,3
+SKU-01718,Holiday Decor,"Reno, NV",26.19,2
+SKU-01719,Cleaning,"Memphis, TN",7.49,4
+SKU-01720,Holiday Decor,"Reno, NV",2.97,4
+SKU-01721,Heating & Cooling,"Dallas, TX",23.78,2
+SKU-01722,Kitchen,"Columbus, OH",24.01,2
+SKU-01723,Electronics,"Dallas, TX",6.04,3
+SKU-01724,Kitchen,"Columbus, OH",85.38,2
+SKU-01725,Holiday Decor,"Columbus, OH",40.98,2
+SKU-01726,Outdoor & Garden,"Reno, NV",6.15,2
+SKU-01727,Heating & Cooling,"Dallas, TX",41.44,3
+SKU-01728,Kitchen,"Memphis, TN",6.82,3
+SKU-01729,Heating & Cooling,"Memphis, TN",71.26,3
+SKU-01730,Cleaning,"Reno, NV",78.69,2
+SKU-01731,Holiday Decor,"Reno, NV",84.21,3
+SKU-01732,Outdoor & Garden,"Dallas, TX",7.35,2
+SKU-01733,Kitchen,"Reno, NV",15.31,2
+SKU-01734,Cleaning,"Memphis, TN",7.23,3
+SKU-01735,Electronics,"Reno, NV",9.28,3
+SKU-01736,Heating & Cooling,"Dallas, TX",105.86,1
+SKU-01737,Cleaning,"Dallas, TX",22.66,3
+SKU-01738,Outdoor & Garden,"Dallas, TX",16.7,3
+SKU-01739,Electronics,"Reno, NV",17.47,2
+SKU-01740,Office Supplies,"Reno, NV",10.33,1
+SKU-01741,Heating & Cooling,"Memphis, TN",13.03,1
+SKU-01742,Cleaning,"Dallas, TX",30.84,2
+SKU-01743,Cleaning,"Memphis, TN",15.85,2
+SKU-01744,Kitchen,"Dallas, TX",14.89,1
+SKU-01745,Office Supplies,"Dallas, TX",17.42,2
+SKU-01746,Kitchen,"Reno, NV",21.96,2
+SKU-01747,Cleaning,"Reno, NV",17.64,3
+SKU-01748,Outdoor & Garden,"Reno, NV",13.55,3
+SKU-01749,Outdoor & Garden,"Reno, NV",14.31,3
+SKU-01750,Kitchen,"Dallas, TX",29.17,1
+SKU-01751,Cleaning,"Reno, NV",15.35,1
+SKU-01752,Office Supplies,"Reno, NV",17.08,2
+SKU-01753,Outdoor & Garden,"Dallas, TX",11.74,2
+SKU-01754,Outdoor & Garden,"Memphis, TN",18.78,3
+SKU-01755,Kitchen,"Reno, NV",30.84,2
+SKU-01756,Cleaning,"Columbus, OH",4.69,2
+SKU-01757,Office Supplies,"Reno, NV",23.57,2
+SKU-01758,Heating & Cooling,"Memphis, TN",33.68,1
+SKU-01759,Heating & Cooling,"Reno, NV",20.59,2
+SKU-01760,Office Supplies,"Memphis, TN",12.25,1
+SKU-01761,Outdoor & Garden,"Columbus, OH",43.53,3
+SKU-01762,Office Supplies,"Reno, NV",44.14,1
+SKU-01763,Heating & Cooling,"Reno, NV",9.77,2
+SKU-01764,Kitchen,"Reno, NV",29.12,2
+SKU-01765,Cleaning,"Reno, NV",24.24,2
+SKU-01766,Electronics,"Columbus, OH",3.89,2
+SKU-01767,Heating & Cooling,"Columbus, OH",26.37,3
+SKU-01768,Cleaning,"Dallas, TX",6.52,2
+SKU-01769,Cleaning,"Dallas, TX",20.58,2
+SKU-01770,Heating & Cooling,"Reno, NV",6.11,3
+SKU-01771,Electronics,"Dallas, TX",30.55,2
+SKU-01772,Heating & Cooling,"Dallas, TX",134.12,1
+SKU-01773,Heating & Cooling,"Memphis, TN",12.09,2
+SKU-01774,Holiday Decor,"Columbus, OH",9.39,4
+SKU-01775,Cleaning,"Reno, NV",5.51,2
+SKU-01776,Holiday Decor,"Memphis, TN",8.76,1
+SKU-01777,Cleaning,"Columbus, OH",46.3,3
+SKU-01778,Cleaning,"Columbus, OH",20.81,2
+SKU-01779,Kitchen,"Columbus, OH",5.01,1
+SKU-01780,Office Supplies,"Memphis, TN",16.48,3
+SKU-01781,Office Supplies,"Memphis, TN",14.69,3
+SKU-01782,Office Supplies,"Dallas, TX",32.54,3
+SKU-01783,Holiday Decor,"Columbus, OH",13.44,2
+SKU-01784,Kitchen,"Memphis, TN",27.55,4
+SKU-01785,Outdoor & Garden,"Columbus, OH",18.41,2
+SKU-01786,Holiday Decor,"Columbus, OH",5.13,3
+SKU-01787,Office Supplies,"Memphis, TN",8.65,3
+SKU-01788,Electronics,"Columbus, OH",57.35,4
+SKU-01789,Electronics,"Dallas, TX",26.73,3
+SKU-01790,Cleaning,"Reno, NV",23.31,4
+SKU-01791,Heating & Cooling,"Reno, NV",19.74,1
+SKU-01792,Cleaning,"Reno, NV",5.38,2
+SKU-01793,Cleaning,"Memphis, TN",16.09,2
+SKU-01794,Electronics,"Memphis, TN",28.31,3
+SKU-01795,Kitchen,"Reno, NV",36.24,2
+SKU-01796,Kitchen,"Reno, NV",46.6,3
+SKU-01797,Holiday Decor,"Dallas, TX",27.5,1
+SKU-01798,Kitchen,"Reno, NV",32.51,3
+SKU-01799,Office Supplies,"Columbus, OH",12.92,1
+SKU-01800,Cleaning,"Dallas, TX",63.36,2
+SKU-01801,Outdoor & Garden,"Memphis, TN",9.36,4
+SKU-01802,Kitchen,"Columbus, OH",26.69,2
+SKU-01803,Kitchen,"Columbus, OH",16.59,2
+SKU-01804,Electronics,"Memphis, TN",56.33,4
+SKU-01805,Electronics,"Dallas, TX",18.35,3
+SKU-01806,Holiday Decor,"Memphis, TN",37.07,1
+SKU-01807,Office Supplies,"Memphis, TN",11.65,2
+SKU-01808,Holiday Decor,"Dallas, TX",53.62,3
+SKU-01809,Outdoor & Garden,"Memphis, TN",44.62,1
+SKU-01810,Outdoor & Garden,"Columbus, OH",72.54,1
+SKU-01811,Outdoor & Garden,"Reno, NV",16.47,3
+SKU-01812,Electronics,"Memphis, TN",43.2,4
+SKU-01813,Holiday Decor,"Reno, NV",36.97,2
+SKU-01814,Outdoor & Garden,"Reno, NV",52.94,1
+SKU-01815,Heating & Cooling,"Memphis, TN",37.94,1
+SKU-01816,Electronics,"Reno, NV",24.48,3
+SKU-01817,Cleaning,"Reno, NV",53.81,2
+SKU-01818,Holiday Decor,"Dallas, TX",2.46,1
+SKU-01819,Holiday Decor,"Memphis, TN",16.34,2
+SKU-01820,Electronics,"Reno, NV",10.67,2
+SKU-01821,Holiday Decor,"Memphis, TN",53.41,4
+SKU-01822,Outdoor & Garden,"Columbus, OH",18.31,3
+SKU-01823,Kitchen,"Dallas, TX",38.75,2
+SKU-01824,Heating & Cooling,"Memphis, TN",23.99,3
+SKU-01825,Kitchen,"Dallas, TX",51.36,4
+SKU-01826,Cleaning,"Columbus, OH",41.48,2
+SKU-01827,Office Supplies,"Memphis, TN",21.48,2
+SKU-01828,Holiday Decor,"Memphis, TN",32.25,2
+SKU-01829,Kitchen,"Reno, NV",21.6,1
+SKU-01830,Office Supplies,"Columbus, OH",15.01,1
+SKU-01831,Kitchen,"Columbus, OH",32.17,2
+SKU-01832,Heating & Cooling,"Reno, NV",75.04,3
+SKU-01833,Cleaning,"Memphis, TN",43.01,2
+SKU-01834,Heating & Cooling,"Memphis, TN",11.43,3
+SKU-01835,Holiday Decor,"Dallas, TX",42.57,3
+SKU-01836,Electronics,"Memphis, TN",11.28,3
+SKU-01837,Office Supplies,"Memphis, TN",1.94,4
+SKU-01838,Kitchen,"Dallas, TX",9.91,2
+SKU-01839,Kitchen,"Memphis, TN",24.23,2
+SKU-01840,Cleaning,"Memphis, TN",6.63,1
+SKU-01841,Outdoor & Garden,"Reno, NV",24.64,3
+SKU-01842,Holiday Decor,"Memphis, TN",54.03,4
+SKU-01843,Cleaning,"Dallas, TX",19.86,1
+SKU-01844,Office Supplies,"Reno, NV",30.04,2
+SKU-01845,Office Supplies,"Memphis, TN",16.84,2
+SKU-01846,Electronics,"Memphis, TN",3.18,3
+SKU-01847,Electronics,"Dallas, TX",25.66,4
+SKU-01848,Electronics,"Columbus, OH",11.54,3
+SKU-01849,Outdoor & Garden,"Reno, NV",26.51,1
+SKU-01850,Kitchen,"Dallas, TX",4.37,2
+SKU-01851,Outdoor & Garden,"Reno, NV",24.24,2
+SKU-01852,Kitchen,"Dallas, TX",32.3,4
+SKU-01853,Heating & Cooling,"Columbus, OH",64.21,2
+SKU-01854,Outdoor & Garden,"Columbus, OH",25.23,1
+SKU-01855,Kitchen,"Dallas, TX",7.34,3
+SKU-01856,Holiday Decor,"Reno, NV",21.69,2
+SKU-01857,Electronics,"Memphis, TN",4.45,3
+SKU-01858,Office Supplies,"Dallas, TX",4.62,3
+SKU-01859,Outdoor & Garden,"Dallas, TX",25.85,1
+SKU-01860,Office Supplies,"Dallas, TX",33.27,2
+SKU-01861,Cleaning,"Dallas, TX",25.34,2
+SKU-01862,Holiday Decor,"Columbus, OH",55.5,1
+SKU-01863,Kitchen,"Reno, NV",40.65,2
+SKU-01864,Kitchen,"Memphis, TN",33.71,3
+SKU-01865,Holiday Decor,"Dallas, TX",5.7,4
+SKU-01866,Heating & Cooling,"Memphis, TN",12.1,4
+SKU-01867,Cleaning,"Reno, NV",24.29,3
+SKU-01868,Electronics,"Memphis, TN",6.65,3
+SKU-01869,Holiday Decor,"Reno, NV",7.95,1
+SKU-01870,Heating & Cooling,"Dallas, TX",6.2,2
+SKU-01871,Office Supplies,"Reno, NV",12.29,2
+SKU-01872,Cleaning,"Columbus, OH",24.25,3
+SKU-01873,Kitchen,"Memphis, TN",54.74,2
+SKU-01874,Office Supplies,"Columbus, OH",21.78,1
+SKU-01875,Heating & Cooling,"Dallas, TX",15.89,2
+SKU-01876,Cleaning,"Reno, NV",9.13,1
+SKU-01877,Office Supplies,"Dallas, TX",60.3,1
+SKU-01878,Holiday Decor,"Dallas, TX",25.82,2
+SKU-01879,Kitchen,"Dallas, TX",37.62,4
+SKU-01880,Holiday Decor,"Columbus, OH",9.15,1
+SKU-01881,Heating & Cooling,"Memphis, TN",7.73,4
+SKU-01882,Kitchen,"Columbus, OH",25.74,3
+SKU-01883,Heating & Cooling,"Dallas, TX",23.0,4
+SKU-01884,Electronics,"Reno, NV",56.01,3
+SKU-01885,Holiday Decor,"Dallas, TX",12.38,2
+SKU-01886,Kitchen,"Reno, NV",17.29,3
+SKU-01887,Heating & Cooling,"Reno, NV",13.83,4
+SKU-01888,Outdoor & Garden,"Dallas, TX",48.34,3
+SKU-01889,Electronics,"Memphis, TN",11.0,1
+SKU-01890,Outdoor & Garden,"Dallas, TX",39.15,2
+SKU-01891,Outdoor & Garden,"Dallas, TX",20.12,4
+SKU-01892,Heating & Cooling,"Reno, NV",32.76,2
+SKU-01893,Outdoor & Garden,"Reno, NV",62.03,1
+SKU-01894,Holiday Decor,"Memphis, TN",31.57,2
+SKU-01895,Cleaning,"Dallas, TX",98.23,1
+SKU-01896,Heating & Cooling,"Columbus, OH",27.75,2
+SKU-01897,Electronics,"Reno, NV",4.85,2
+SKU-01898,Electronics,"Reno, NV",28.22,2
+SKU-01899,Holiday Decor,"Dallas, TX",17.65,2
+SKU-01900,Heating & Cooling,"Reno, NV",10.41,2
+SKU-01901,Outdoor & Garden,"Columbus, OH",17.73,3
+SKU-01902,Office Supplies,"Memphis, TN",10.26,1
+SKU-01903,Office Supplies,"Reno, NV",29.28,2
+SKU-01904,Outdoor & Garden,"Columbus, OH",26.03,1
+SKU-01905,Electronics,"Reno, NV",42.38,4
+SKU-01906,Holiday Decor,"Dallas, TX",34.3,1
+SKU-01907,Kitchen,"Memphis, TN",34.75,4
+SKU-01908,Office Supplies,"Memphis, TN",6.84,1
+SKU-01909,Kitchen,"Memphis, TN",16.52,2
+SKU-01910,Holiday Decor,"Reno, NV",4.33,3
+SKU-01911,Electronics,"Columbus, OH",33.32,1
+SKU-01912,Outdoor & Garden,"Dallas, TX",20.55,1
+SKU-01913,Kitchen,"Columbus, OH",25.62,3
+SKU-01914,Cleaning,"Columbus, OH",19.01,2
+SKU-01915,Cleaning,"Dallas, TX",26.18,1
+SKU-01916,Electronics,"Dallas, TX",4.0,3
+SKU-01917,Electronics,"Memphis, TN",26.59,1
+SKU-01918,Heating & Cooling,"Dallas, TX",83.25,2
+SKU-01919,Holiday Decor,"Reno, NV",27.65,1
+SKU-01920,Heating & Cooling,"Reno, NV",14.24,2
+SKU-01921,Outdoor & Garden,"Dallas, TX",59.13,3
+SKU-01922,Cleaning,"Reno, NV",26.56,2
+SKU-01923,Electronics,"Dallas, TX",27.56,2
+SKU-01924,Office Supplies,"Memphis, TN",99.93,2
+SKU-01925,Electronics,"Memphis, TN",29.64,2
+SKU-01926,Outdoor & Garden,"Columbus, OH",12.15,2
+SKU-01927,Cleaning,"Columbus, OH",10.36,4
+SKU-01928,Outdoor & Garden,"Memphis, TN",49.75,3
+SKU-01929,Kitchen,"Reno, NV",5.52,3
+SKU-01930,Electronics,"Memphis, TN",13.54,3
+SKU-01931,Holiday Decor,"Memphis, TN",11.8,2
+SKU-01932,Cleaning,"Memphis, TN",44.91,3
+SKU-01933,Cleaning,"Columbus, OH",17.14,2
+SKU-01934,Office Supplies,"Reno, NV",23.39,4
+SKU-01935,Holiday Decor,"Memphis, TN",4.51,2
+SKU-01936,Heating & Cooling,"Reno, NV",13.43,4
+SKU-01937,Kitchen,"Memphis, TN",19.68,2
+SKU-01938,Electronics,"Dallas, TX",19.42,3
+SKU-01939,Holiday Decor,"Dallas, TX",20.11,4
+SKU-01940,Holiday Decor,"Memphis, TN",32.3,2
+SKU-01941,Heating & Cooling,"Columbus, OH",24.55,3
+SKU-01942,Holiday Decor,"Memphis, TN",58.56,1
+SKU-01943,Kitchen,"Memphis, TN",13.21,2
+SKU-01944,Cleaning,"Memphis, TN",18.25,2
+SKU-01945,Electronics,"Memphis, TN",14.09,4
+SKU-01946,Cleaning,"Reno, NV",70.21,3
+SKU-01947,Office Supplies,"Memphis, TN",55.59,1
+SKU-01948,Outdoor & Garden,"Dallas, TX",6.91,2
+SKU-01949,Heating & Cooling,"Columbus, OH",7.22,1
+SKU-01950,Office Supplies,"Memphis, TN",41.58,3
+SKU-01951,Kitchen,"Memphis, TN",45.83,2
+SKU-01952,Holiday Decor,"Reno, NV",30.9,3
+SKU-01953,Kitchen,"Reno, NV",6.22,2
+SKU-01954,Electronics,"Reno, NV",12.73,3
+SKU-01955,Cleaning,"Memphis, TN",11.94,4
+SKU-01956,Holiday Decor,"Dallas, TX",16.3,2
+SKU-01957,Electronics,"Columbus, OH",17.35,1
+SKU-01958,Holiday Decor,"Dallas, TX",5.45,1
+SKU-01959,Outdoor & Garden,"Memphis, TN",11.67,3
+SKU-01960,Kitchen,"Memphis, TN",13.01,1
+SKU-01961,Cleaning,"Memphis, TN",3.75,1
+SKU-01962,Electronics,"Columbus, OH",77.13,1
+SKU-01963,Outdoor & Garden,"Reno, NV",76.88,4
+SKU-01964,Kitchen,"Memphis, TN",10.23,2
+SKU-01965,Electronics,"Memphis, TN",13.08,1
+SKU-01966,Office Supplies,"Memphis, TN",13.35,1
+SKU-01967,Electronics,"Columbus, OH",10.88,3
+SKU-01968,Outdoor & Garden,"Reno, NV",31.21,3
+SKU-01969,Outdoor & Garden,"Reno, NV",8.4,2
+SKU-01970,Heating & Cooling,"Memphis, TN",42.4,2
+SKU-01971,Electronics,"Memphis, TN",33.18,1
+SKU-01972,Cleaning,"Memphis, TN",19.88,2
+SKU-01973,Cleaning,"Dallas, TX",96.27,4
+SKU-01974,Outdoor & Garden,"Memphis, TN",39.51,1
+SKU-01975,Electronics,"Dallas, TX",14.97,2
+SKU-01976,Electronics,"Memphis, TN",17.16,2
+SKU-01977,Holiday Decor,"Reno, NV",51.06,2
+SKU-01978,Electronics,"Memphis, TN",10.79,2
+SKU-01979,Heating & Cooling,"Columbus, OH",8.65,2
+SKU-01980,Kitchen,"Reno, NV",38.81,3
+SKU-01981,Office Supplies,"Columbus, OH",36.41,3
+SKU-01982,Holiday Decor,"Reno, NV",11.2,3
+SKU-01983,Heating & Cooling,"Dallas, TX",94.0,4
+SKU-01984,Electronics,"Reno, NV",14.67,1
+SKU-01985,Cleaning,"Memphis, TN",46.61,1
+SKU-01986,Cleaning,"Dallas, TX",29.9,1
+SKU-01987,Holiday Decor,"Columbus, OH",10.69,2
+SKU-01988,Cleaning,"Reno, NV",18.68,3
+SKU-01989,Electronics,"Reno, NV",2.85,4
+SKU-01990,Outdoor & Garden,"Reno, NV",45.27,2
+SKU-01991,Cleaning,"Dallas, TX",21.74,4
+SKU-01992,Kitchen,"Dallas, TX",44.38,3
+SKU-01993,Office Supplies,"Reno, NV",10.54,1
+SKU-01994,Cleaning,"Columbus, OH",17.7,1
+SKU-01995,Kitchen,"Memphis, TN",6.81,1
+SKU-01996,Heating & Cooling,"Columbus, OH",11.38,3
+SKU-01997,Kitchen,"Columbus, OH",38.18,2
+SKU-01998,Heating & Cooling,"Memphis, TN",31.28,2
+SKU-01999,Holiday Decor,"Columbus, OH",60.1,2
+SKU-02000,Office Supplies,"Reno, NV",48.0,2
+SKU-02001,Office Supplies,"Columbus, OH",23.44,2
+SKU-02002,Cleaning,"Columbus, OH",2.72,1
+SKU-02003,Heating & Cooling,"Memphis, TN",65.48,2
+SKU-02004,Outdoor & Garden,"Dallas, TX",24.5,3
+SKU-02005,Kitchen,"Columbus, OH",261.35,4
+SKU-02006,Kitchen,"Columbus, OH",93.0,1
+SKU-02007,Outdoor & Garden,"Columbus, OH",34.68,2
+SKU-02008,Kitchen,"Dallas, TX",25.16,2
+SKU-02009,Office Supplies,"Reno, NV",16.41,3
+SKU-02010,Kitchen,"Memphis, TN",8.71,2
+SKU-02011,Outdoor & Garden,"Dallas, TX",12.59,2
+SKU-02012,Heating & Cooling,"Dallas, TX",19.89,2
+SKU-02013,Outdoor & Garden,"Reno, NV",8.77,1
+SKU-02014,Electronics,"Memphis, TN",16.26,4
+SKU-02015,Kitchen,"Columbus, OH",48.9,2
+SKU-02016,Heating & Cooling,"Dallas, TX",9.25,2
+SKU-02017,Outdoor & Garden,"Memphis, TN",17.3,2
+SKU-02018,Cleaning,"Dallas, TX",16.19,1
+SKU-02019,Office Supplies,"Dallas, TX",22.94,3
+SKU-02020,Outdoor & Garden,"Memphis, TN",9.65,3
+SKU-02021,Kitchen,"Columbus, OH",14.44,3
+SKU-02022,Cleaning,"Memphis, TN",3.22,2
+SKU-02023,Holiday Decor,"Reno, NV",17.65,3
+SKU-02024,Holiday Decor,"Memphis, TN",35.04,3
+SKU-02025,Heating & Cooling,"Memphis, TN",35.15,3
+SKU-02026,Holiday Decor,"Columbus, OH",49.51,3
+SKU-02027,Cleaning,"Columbus, OH",8.96,1
+SKU-02028,Electronics,"Reno, NV",25.72,3
+SKU-02029,Heating & Cooling,"Memphis, TN",22.3,1
+SKU-02030,Holiday Decor,"Dallas, TX",16.7,2
+SKU-02031,Office Supplies,"Dallas, TX",26.54,1
+SKU-02032,Office Supplies,"Dallas, TX",21.73,2
+SKU-02033,Holiday Decor,"Reno, NV",9.83,2
+SKU-02034,Kitchen,"Reno, NV",76.27,2
+SKU-02035,Kitchen,"Reno, NV",74.79,1
+SKU-02036,Outdoor & Garden,"Dallas, TX",7.75,2
+SKU-02037,Outdoor & Garden,"Reno, NV",32.5,3
+SKU-02038,Kitchen,"Columbus, OH",12.34,1
+SKU-02039,Cleaning,"Reno, NV",39.62,3
+SKU-02040,Electronics,"Columbus, OH",11.12,2
+SKU-02041,Office Supplies,"Reno, NV",8.15,1
+SKU-02042,Holiday Decor,"Columbus, OH",30.8,2
+SKU-02043,Heating & Cooling,"Reno, NV",13.54,1
+SKU-02044,Cleaning,"Reno, NV",25.2,3
+SKU-02045,Outdoor & Garden,"Columbus, OH",14.59,2
+SKU-02046,Heating & Cooling,"Memphis, TN",8.61,2
+SKU-02047,Office Supplies,"Dallas, TX",2.64,2
+SKU-02048,Office Supplies,"Memphis, TN",45.74,3
+SKU-02049,Office Supplies,"Reno, NV",26.75,1
+SKU-02050,Heating & Cooling,"Reno, NV",3.69,4
+SKU-02051,Heating & Cooling,"Memphis, TN",8.58,1
+SKU-02052,Heating & Cooling,"Columbus, OH",16.74,3
+SKU-02053,Holiday Decor,"Columbus, OH",58.07,2
+SKU-02054,Kitchen,"Dallas, TX",35.81,2
+SKU-02055,Heating & Cooling,"Dallas, TX",38.66,3
+SKU-02056,Outdoor & Garden,"Reno, NV",27.95,1
+SKU-02057,Kitchen,"Memphis, TN",20.2,1
+SKU-02058,Electronics,"Reno, NV",22.54,4
+SKU-02059,Cleaning,"Dallas, TX",28.52,1
+SKU-02060,Kitchen,"Reno, NV",12.61,3
+SKU-02061,Holiday Decor,"Reno, NV",3.92,2
+SKU-02062,Heating & Cooling,"Memphis, TN",27.32,3
+SKU-02063,Kitchen,"Dallas, TX",17.41,1
+SKU-02064,Kitchen,"Dallas, TX",6.08,3
+SKU-02065,Cleaning,"Dallas, TX",16.73,3
+SKU-02066,Outdoor & Garden,"Reno, NV",50.43,2
+SKU-02067,Heating & Cooling,"Memphis, TN",9.84,1
+SKU-02068,Kitchen,"Dallas, TX",15.54,1
+SKU-02069,Electronics,"Columbus, OH",13.92,1
+SKU-02070,Cleaning,"Columbus, OH",10.08,1
+SKU-02071,Cleaning,"Memphis, TN",11.5,4
+SKU-02072,Cleaning,"Reno, NV",16.94,3
+SKU-02073,Electronics,"Reno, NV",40.69,2
+SKU-02074,Outdoor & Garden,"Columbus, OH",22.0,2
+SKU-02075,Cleaning,"Columbus, OH",39.82,1
+SKU-02076,Heating & Cooling,"Dallas, TX",17.03,3
+SKU-02077,Office Supplies,"Memphis, TN",21.58,2
+SKU-02078,Kitchen,"Columbus, OH",5.71,2
+SKU-02079,Holiday Decor,"Memphis, TN",28.27,2
+SKU-02080,Heating & Cooling,"Reno, NV",40.82,3
+SKU-02081,Heating & Cooling,"Dallas, TX",21.36,2
+SKU-02082,Electronics,"Dallas, TX",45.72,2
+SKU-02083,Outdoor & Garden,"Memphis, TN",51.53,2
+SKU-02084,Office Supplies,"Dallas, TX",22.8,1
+SKU-02085,Outdoor & Garden,"Reno, NV",29.29,4
+SKU-02086,Office Supplies,"Columbus, OH",94.99,3
+SKU-02087,Cleaning,"Columbus, OH",11.0,3
+SKU-02088,Cleaning,"Memphis, TN",27.72,1
+SKU-02089,Heating & Cooling,"Dallas, TX",86.88,2
+SKU-02090,Electronics,"Dallas, TX",12.48,1
+SKU-02091,Holiday Decor,"Reno, NV",91.33,1
+SKU-02092,Office Supplies,"Dallas, TX",22.92,1
+SKU-02093,Electronics,"Dallas, TX",12.28,2
+SKU-02094,Office Supplies,"Reno, NV",33.32,3
+SKU-02095,Cleaning,"Memphis, TN",39.36,3
+SKU-02096,Outdoor & Garden,"Columbus, OH",14.56,2
+SKU-02097,Cleaning,"Memphis, TN",25.01,2
+SKU-02098,Electronics,"Reno, NV",15.87,4
+SKU-02099,Outdoor & Garden,"Dallas, TX",13.55,1
+SKU-02100,Electronics,"Memphis, TN",28.79,2
+SKU-02101,Office Supplies,"Dallas, TX",45.86,3
+SKU-02102,Outdoor & Garden,"Memphis, TN",11.18,2
+SKU-02103,Cleaning,"Dallas, TX",18.66,2
+SKU-02104,Holiday Decor,"Reno, NV",105.04,2
+SKU-02105,Heating & Cooling,"Dallas, TX",33.51,2
+SKU-02106,Electronics,"Columbus, OH",6.62,3
+SKU-02107,Holiday Decor,"Dallas, TX",38.8,1
+SKU-02108,Kitchen,"Reno, NV",8.4,1
+SKU-02109,Holiday Decor,"Dallas, TX",6.35,3
+SKU-02110,Holiday Decor,"Dallas, TX",20.11,3
+SKU-02111,Office Supplies,"Dallas, TX",62.76,1
+SKU-02112,Holiday Decor,"Memphis, TN",44.39,4
+SKU-02113,Office Supplies,"Dallas, TX",65.3,2
+SKU-02114,Kitchen,"Columbus, OH",40.54,2
+SKU-02115,Office Supplies,"Reno, NV",16.18,3
+SKU-02116,Kitchen,"Memphis, TN",31.83,4
+SKU-02117,Cleaning,"Memphis, TN",85.57,2
+SKU-02118,Heating & Cooling,"Dallas, TX",104.88,3
+SKU-02119,Outdoor & Garden,"Dallas, TX",6.06,2
+SKU-02120,Office Supplies,"Dallas, TX",27.16,2
+SKU-02121,Kitchen,"Memphis, TN",12.52,4
+SKU-02122,Cleaning,"Reno, NV",44.86,2
+SKU-02123,Office Supplies,"Columbus, OH",36.57,4
+SKU-02124,Cleaning,"Columbus, OH",21.34,2
+SKU-02125,Heating & Cooling,"Memphis, TN",12.14,3
+SKU-02126,Kitchen,"Columbus, OH",29.83,3
+SKU-02127,Kitchen,"Columbus, OH",19.91,3
+SKU-02128,Cleaning,"Dallas, TX",23.85,1
+SKU-02129,Outdoor & Garden,"Dallas, TX",18.88,3
+SKU-02130,Kitchen,"Reno, NV",27.56,2
+SKU-02131,Office Supplies,"Columbus, OH",21.51,1
+SKU-02132,Cleaning,"Reno, NV",40.7,1
+SKU-02133,Cleaning,"Columbus, OH",2.34,4
+SKU-02134,Holiday Decor,"Columbus, OH",17.49,4
+SKU-02135,Office Supplies,"Memphis, TN",14.42,1
+SKU-02136,Outdoor & Garden,"Columbus, OH",27.42,3
+SKU-02137,Outdoor & Garden,"Columbus, OH",41.7,2
+SKU-02138,Outdoor & Garden,"Memphis, TN",25.17,4
+SKU-02139,Kitchen,"Dallas, TX",22.37,2
+SKU-02140,Kitchen,"Reno, NV",14.34,3
+SKU-02141,Electronics,"Memphis, TN",37.94,1
+SKU-02142,Outdoor & Garden,"Columbus, OH",91.13,4
+SKU-02143,Cleaning,"Reno, NV",29.73,3
+SKU-02144,Cleaning,"Memphis, TN",25.43,2
+SKU-02145,Heating & Cooling,"Reno, NV",29.83,2
+SKU-02146,Heating & Cooling,"Memphis, TN",13.77,4
+SKU-02147,Cleaning,"Dallas, TX",11.35,2
+SKU-02148,Cleaning,"Memphis, TN",10.9,3
+SKU-02149,Cleaning,"Reno, NV",24.22,3
+SKU-02150,Holiday Decor,"Dallas, TX",37.45,1
+SKU-02151,Cleaning,"Dallas, TX",26.45,2
+SKU-02152,Outdoor & Garden,"Columbus, OH",16.28,3
+SKU-02153,Electronics,"Columbus, OH",34.33,2
+SKU-02154,Holiday Decor,"Memphis, TN",16.06,3
+SKU-02155,Heating & Cooling,"Memphis, TN",27.3,2
+SKU-02156,Outdoor & Garden,"Reno, NV",13.56,3
+SKU-02157,Cleaning,"Columbus, OH",27.7,4
+SKU-02158,Heating & Cooling,"Memphis, TN",9.97,2
+SKU-02159,Outdoor & Garden,"Memphis, TN",5.85,1
+SKU-02160,Heating & Cooling,"Memphis, TN",31.41,2
+SKU-02161,Office Supplies,"Memphis, TN",63.88,3
+SKU-02162,Electronics,"Reno, NV",14.56,2
+SKU-02163,Kitchen,"Memphis, TN",2.77,4
+SKU-02164,Office Supplies,"Columbus, OH",50.61,3
+SKU-02165,Office Supplies,"Columbus, OH",23.3,3
+SKU-02166,Office Supplies,"Reno, NV",132.04,3
+SKU-02167,Heating & Cooling,"Columbus, OH",66.32,4
+SKU-02168,Outdoor & Garden,"Reno, NV",13.73,1
+SKU-02169,Heating & Cooling,"Memphis, TN",20.23,3
+SKU-02170,Outdoor & Garden,"Reno, NV",30.98,3
+SKU-02171,Cleaning,"Dallas, TX",12.87,4
+SKU-02172,Kitchen,"Columbus, OH",72.86,1
+SKU-02173,Cleaning,"Dallas, TX",35.31,3
+SKU-02174,Holiday Decor,"Columbus, OH",11.28,2
+SKU-02175,Office Supplies,"Columbus, OH",62.68,1
+SKU-02176,Holiday Decor,"Memphis, TN",7.58,4
+SKU-02177,Kitchen,"Memphis, TN",33.8,1
+SKU-02178,Heating & Cooling,"Dallas, TX",7.66,2
+SKU-02179,Outdoor & Garden,"Reno, NV",46.75,3
+SKU-02180,Cleaning,"Dallas, TX",11.04,2
+SKU-02181,Heating & Cooling,"Memphis, TN",13.65,2
+SKU-02182,Electronics,"Memphis, TN",26.9,2
+SKU-02183,Heating & Cooling,"Reno, NV",27.66,2
+SKU-02184,Holiday Decor,"Columbus, OH",28.04,3
+SKU-02185,Cleaning,"Columbus, OH",23.04,1
+SKU-02186,Holiday Decor,"Memphis, TN",9.48,2
+SKU-02187,Heating & Cooling,"Dallas, TX",17.38,2
+SKU-02188,Holiday Decor,"Columbus, OH",20.74,3
+SKU-02189,Cleaning,"Reno, NV",26.69,4
+SKU-02190,Heating & Cooling,"Reno, NV",12.94,3
+SKU-02191,Office Supplies,"Reno, NV",37.59,2
+SKU-02192,Holiday Decor,"Dallas, TX",14.55,3
+SKU-02193,Holiday Decor,"Dallas, TX",12.23,2
+SKU-02194,Cleaning,"Columbus, OH",9.58,3
+SKU-02195,Kitchen,"Reno, NV",9.4,2
+SKU-02196,Outdoor & Garden,"Memphis, TN",9.02,2
+SKU-02197,Kitchen,"Dallas, TX",12.06,1
+SKU-02198,Cleaning,"Dallas, TX",65.08,2
+SKU-02199,Kitchen,"Reno, NV",20.68,3
+SKU-02200,Outdoor & Garden,"Memphis, TN",84.79,2
+SKU-02201,Office Supplies,"Memphis, TN",4.9,2
+SKU-02202,Office Supplies,"Dallas, TX",38.54,3
+SKU-02203,Outdoor & Garden,"Memphis, TN",34.84,4
+SKU-02204,Cleaning,"Memphis, TN",5.28,3
+SKU-02205,Heating & Cooling,"Dallas, TX",23.32,2
+SKU-02206,Holiday Decor,"Dallas, TX",23.43,2
+SKU-02207,Holiday Decor,"Memphis, TN",27.79,2
+SKU-02208,Electronics,"Reno, NV",12.3,3
+SKU-02209,Electronics,"Dallas, TX",28.96,1
+SKU-02210,Cleaning,"Columbus, OH",45.94,2
+SKU-02211,Holiday Decor,"Reno, NV",9.0,2
+SKU-02212,Kitchen,"Reno, NV",14.8,2
+SKU-02213,Kitchen,"Columbus, OH",32.78,3
+SKU-02214,Holiday Decor,"Reno, NV",9.77,2
+SKU-02215,Heating & Cooling,"Dallas, TX",40.54,3
+SKU-02216,Outdoor & Garden,"Columbus, OH",20.38,2
+SKU-02217,Office Supplies,"Reno, NV",41.98,3
+SKU-02218,Kitchen,"Reno, NV",1.8,3
+SKU-02219,Cleaning,"Columbus, OH",43.58,4
+SKU-02220,Heating & Cooling,"Columbus, OH",30.02,2
+SKU-02221,Kitchen,"Reno, NV",34.66,1
+SKU-02222,Electronics,"Memphis, TN",11.56,3
+SKU-02223,Cleaning,"Reno, NV",77.15,2
+SKU-02224,Electronics,"Reno, NV",11.08,2
+SKU-02225,Cleaning,"Reno, NV",42.91,4
+SKU-02226,Office Supplies,"Columbus, OH",19.02,1
+SKU-02227,Electronics,"Columbus, OH",4.44,2
+SKU-02228,Kitchen,"Reno, NV",34.19,1
+SKU-02229,Office Supplies,"Dallas, TX",21.12,2
+SKU-02230,Cleaning,"Memphis, TN",11.11,1
+SKU-02231,Electronics,"Dallas, TX",17.88,3
+SKU-02232,Holiday Decor,"Reno, NV",183.53,3
+SKU-02233,Outdoor & Garden,"Memphis, TN",11.82,2
+SKU-02234,Heating & Cooling,"Memphis, TN",45.18,3
+SKU-02235,Cleaning,"Columbus, OH",17.84,4
+SKU-02236,Office Supplies,"Memphis, TN",23.6,1
+SKU-02237,Outdoor & Garden,"Columbus, OH",43.45,2
+SKU-02238,Office Supplies,"Columbus, OH",42.99,1
+SKU-02239,Electronics,"Dallas, TX",28.21,1
+SKU-02240,Kitchen,"Dallas, TX",9.1,3
+SKU-02241,Electronics,"Memphis, TN",25.31,1
+SKU-02242,Kitchen,"Columbus, OH",24.19,1
+SKU-02243,Outdoor & Garden,"Memphis, TN",12.5,3
+SKU-02244,Outdoor & Garden,"Dallas, TX",8.59,2
+SKU-02245,Cleaning,"Memphis, TN",53.65,2
+SKU-02246,Electronics,"Memphis, TN",7.99,4
+SKU-02247,Office Supplies,"Memphis, TN",34.94,3
+SKU-02248,Heating & Cooling,"Reno, NV",11.11,2
+SKU-02249,Cleaning,"Dallas, TX",34.42,3
+SKU-02250,Heating & Cooling,"Reno, NV",4.22,2
+SKU-02251,Cleaning,"Reno, NV",40.76,4
+SKU-02252,Outdoor & Garden,"Dallas, TX",15.73,3
+SKU-02253,Office Supplies,"Memphis, TN",9.41,2
+SKU-02254,Office Supplies,"Dallas, TX",98.73,4
+SKU-02255,Office Supplies,"Columbus, OH",19.72,2
+SKU-02256,Electronics,"Reno, NV",23.98,2
+SKU-02257,Kitchen,"Reno, NV",22.98,2
+SKU-02258,Kitchen,"Dallas, TX",37.26,2
+SKU-02259,Cleaning,"Dallas, TX",13.19,2
+SKU-02260,Office Supplies,"Columbus, OH",73.14,3
+SKU-02261,Cleaning,"Columbus, OH",10.65,1
+SKU-02262,Electronics,"Reno, NV",13.09,4
+SKU-02263,Outdoor & Garden,"Columbus, OH",23.8,1
+SKU-02264,Electronics,"Reno, NV",111.28,2
+SKU-02265,Electronics,"Dallas, TX",13.89,1
+SKU-02266,Office Supplies,"Columbus, OH",27.9,4
+SKU-02267,Kitchen,"Memphis, TN",14.28,3
+SKU-02268,Cleaning,"Reno, NV",11.11,1
+SKU-02269,Kitchen,"Columbus, OH",25.54,2
+SKU-02270,Electronics,"Memphis, TN",66.66,2
+SKU-02271,Kitchen,"Dallas, TX",7.11,4
+SKU-02272,Outdoor & Garden,"Reno, NV",24.63,1
+SKU-02273,Holiday Decor,"Columbus, OH",31.02,2
+SKU-02274,Kitchen,"Memphis, TN",17.05,2
+SKU-02275,Kitchen,"Reno, NV",15.87,2
+SKU-02276,Kitchen,"Dallas, TX",10.79,2
+SKU-02277,Cleaning,"Columbus, OH",14.52,4
+SKU-02278,Office Supplies,"Columbus, OH",12.74,3
+SKU-02279,Outdoor & Garden,"Memphis, TN",43.06,2
+SKU-02280,Holiday Decor,"Dallas, TX",12.51,1
+SKU-02281,Office Supplies,"Reno, NV",25.98,2
+SKU-02282,Heating & Cooling,"Reno, NV",55.48,2
+SKU-02283,Office Supplies,"Memphis, TN",9.18,2
+SKU-02284,Electronics,"Columbus, OH",9.78,3
+SKU-02285,Heating & Cooling,"Reno, NV",20.97,3
+SKU-02286,Electronics,"Reno, NV",13.08,2
+SKU-02287,Electronics,"Columbus, OH",44.3,3
+SKU-02288,Outdoor & Garden,"Dallas, TX",38.04,2
+SKU-02289,Electronics,"Reno, NV",26.11,2
+SKU-02290,Cleaning,"Columbus, OH",52.82,1
+SKU-02291,Holiday Decor,"Reno, NV",16.12,2
+SKU-02292,Kitchen,"Memphis, TN",22.17,1
+SKU-02293,Outdoor & Garden,"Dallas, TX",52.55,4
+SKU-02294,Office Supplies,"Memphis, TN",141.27,2
+SKU-02295,Holiday Decor,"Memphis, TN",14.8,2
+SKU-02296,Holiday Decor,"Columbus, OH",15.93,2
+SKU-02297,Cleaning,"Columbus, OH",71.91,2
+SKU-02298,Holiday Decor,"Reno, NV",21.83,2
+SKU-02299,Kitchen,"Dallas, TX",6.55,4
+SKU-02300,Cleaning,"Dallas, TX",29.35,2
+SKU-02301,Cleaning,"Columbus, OH",20.76,2
+SKU-02302,Office Supplies,"Columbus, OH",23.54,1
+SKU-02303,Cleaning,"Dallas, TX",44.04,1
+SKU-02304,Kitchen,"Reno, NV",14.0,1
+SKU-02305,Heating & Cooling,"Reno, NV",13.39,2
+SKU-02306,Kitchen,"Memphis, TN",11.76,2
+SKU-02307,Holiday Decor,"Reno, NV",55.58,3
+SKU-02308,Electronics,"Reno, NV",26.9,3
+SKU-02309,Cleaning,"Columbus, OH",2.58,2
+SKU-02310,Kitchen,"Reno, NV",44.79,2
+SKU-02311,Kitchen,"Columbus, OH",29.34,1
+SKU-02312,Outdoor & Garden,"Columbus, OH",2.19,4
+SKU-02313,Cleaning,"Columbus, OH",77.25,2
+SKU-02314,Heating & Cooling,"Dallas, TX",92.12,2
+SKU-02315,Cleaning,"Memphis, TN",22.77,1
+SKU-02316,Kitchen,"Reno, NV",35.08,3
+SKU-02317,Electronics,"Dallas, TX",15.17,2
+SKU-02318,Outdoor & Garden,"Reno, NV",14.12,2
+SKU-02319,Kitchen,"Reno, NV",52.81,2
+SKU-02320,Office Supplies,"Dallas, TX",14.64,2
+SKU-02321,Office Supplies,"Reno, NV",14.31,3
+SKU-02322,Holiday Decor,"Dallas, TX",30.09,1
+SKU-02323,Kitchen,"Dallas, TX",6.64,2
+SKU-02324,Heating & Cooling,"Columbus, OH",14.42,3
+SKU-02325,Outdoor & Garden,"Reno, NV",38.94,1
+SKU-02326,Outdoor & Garden,"Columbus, OH",4.85,3
+SKU-02327,Outdoor & Garden,"Reno, NV",18.07,3
+SKU-02328,Outdoor & Garden,"Memphis, TN",14.36,2
+SKU-02329,Holiday Decor,"Dallas, TX",10.76,2
+SKU-02330,Heating & Cooling,"Reno, NV",7.38,2
+SKU-02331,Kitchen,"Reno, NV",9.35,2
+SKU-02332,Electronics,"Columbus, OH",11.32,2
+SKU-02333,Electronics,"Dallas, TX",10.21,2
+SKU-02334,Holiday Decor,"Dallas, TX",16.04,1
+SKU-02335,Electronics,"Columbus, OH",14.23,3
+SKU-02336,Electronics,"Dallas, TX",8.64,3
+SKU-02337,Kitchen,"Columbus, OH",25.67,2
+SKU-02338,Outdoor & Garden,"Columbus, OH",24.35,3
+SKU-02339,Outdoor & Garden,"Memphis, TN",6.45,1
+SKU-02340,Kitchen,"Dallas, TX",44.97,1
+SKU-02341,Kitchen,"Reno, NV",16.94,3
+SKU-02342,Office Supplies,"Columbus, OH",31.34,3
+SKU-02343,Kitchen,"Memphis, TN",11.19,2
+SKU-02344,Kitchen,"Memphis, TN",8.52,2
+SKU-02345,Holiday Decor,"Columbus, OH",20.36,3
+SKU-02346,Cleaning,"Dallas, TX",8.99,2
+SKU-02347,Cleaning,"Dallas, TX",43.98,4
+SKU-02348,Holiday Decor,"Reno, NV",108.42,1
+SKU-02349,Cleaning,"Columbus, OH",36.29,3
+SKU-02350,Kitchen,"Memphis, TN",20.11,2
+SKU-02351,Holiday Decor,"Memphis, TN",14.4,2
+SKU-02352,Heating & Cooling,"Columbus, OH",10.28,3
+SKU-02353,Holiday Decor,"Reno, NV",16.89,4
+SKU-02354,Cleaning,"Columbus, OH",10.31,2
+SKU-02355,Heating & Cooling,"Columbus, OH",12.27,1
+SKU-02356,Office Supplies,"Columbus, OH",56.75,3
+SKU-02357,Electronics,"Columbus, OH",14.99,2
+SKU-02358,Outdoor & Garden,"Memphis, TN",36.47,2
+SKU-02359,Office Supplies,"Dallas, TX",45.84,2
+SKU-02360,Holiday Decor,"Reno, NV",22.54,1
+SKU-02361,Cleaning,"Dallas, TX",27.16,1
+SKU-02362,Outdoor & Garden,"Dallas, TX",23.02,1
+SKU-02363,Kitchen,"Columbus, OH",10.51,1
+SKU-02364,Cleaning,"Memphis, TN",16.65,1
+SKU-02365,Outdoor & Garden,"Memphis, TN",34.35,3
+SKU-02366,Holiday Decor,"Memphis, TN",7.04,2
+SKU-02367,Heating & Cooling,"Reno, NV",13.51,1
+SKU-02368,Office Supplies,"Columbus, OH",27.91,3
+SKU-02369,Outdoor & Garden,"Memphis, TN",31.47,4
+SKU-02370,Kitchen,"Columbus, OH",20.83,3
+SKU-02371,Holiday Decor,"Memphis, TN",15.39,2
+SKU-02372,Holiday Decor,"Columbus, OH",28.01,2
+SKU-02373,Cleaning,"Dallas, TX",25.25,3
+SKU-02374,Electronics,"Reno, NV",20.96,3
+SKU-02375,Office Supplies,"Columbus, OH",20.84,3
+SKU-02376,Cleaning,"Dallas, TX",26.4,2
+SKU-02377,Holiday Decor,"Columbus, OH",12.57,4
+SKU-02378,Kitchen,"Memphis, TN",44.87,3
+SKU-02379,Holiday Decor,"Columbus, OH",56.0,3
+SKU-02380,Heating & Cooling,"Dallas, TX",16.98,2
+SKU-02381,Electronics,"Dallas, TX",3.17,2
+SKU-02382,Holiday Decor,"Memphis, TN",7.81,3
+SKU-02383,Holiday Decor,"Dallas, TX",35.64,1
+SKU-02384,Holiday Decor,"Columbus, OH",9.28,2
+SKU-02385,Cleaning,"Memphis, TN",29.27,1
+SKU-02386,Kitchen,"Reno, NV",7.43,1
+SKU-02387,Heating & Cooling,"Columbus, OH",31.58,3
+SKU-02388,Outdoor & Garden,"Dallas, TX",22.07,3
+SKU-02389,Kitchen,"Reno, NV",20.47,1
+SKU-02390,Outdoor & Garden,"Dallas, TX",14.63,2
+SKU-02391,Heating & Cooling,"Memphis, TN",27.63,2
+SKU-02392,Cleaning,"Dallas, TX",8.04,1
+SKU-02393,Cleaning,"Memphis, TN",25.82,2
+SKU-02394,Holiday Decor,"Columbus, OH",16.54,1
+SKU-02395,Cleaning,"Memphis, TN",73.65,2
+SKU-02396,Holiday Decor,"Memphis, TN",4.0,2
+SKU-02397,Office Supplies,"Reno, NV",23.37,3
+SKU-02398,Outdoor & Garden,"Columbus, OH",11.51,2
+SKU-02399,Cleaning,"Columbus, OH",29.83,2
+SKU-02400,Outdoor & Garden,"Memphis, TN",42.38,2
+SKU-02401,Electronics,"Columbus, OH",6.6,2
+SKU-02402,Holiday Decor,"Reno, NV",61.29,2
+SKU-02403,Holiday Decor,"Columbus, OH",14.02,2
+SKU-02404,Office Supplies,"Columbus, OH",16.47,2
+SKU-02405,Kitchen,"Dallas, TX",11.32,1
+SKU-02406,Electronics,"Dallas, TX",3.24,3
+SKU-02407,Electronics,"Memphis, TN",13.26,3
+SKU-02408,Kitchen,"Columbus, OH",7.19,2
+SKU-02409,Electronics,"Dallas, TX",5.25,4
+SKU-02410,Heating & Cooling,"Dallas, TX",49.26,4
+SKU-02411,Outdoor & Garden,"Dallas, TX",47.67,1
+SKU-02412,Kitchen,"Reno, NV",25.23,2
+SKU-02413,Electronics,"Reno, NV",9.19,4
+SKU-02414,Outdoor & Garden,"Memphis, TN",48.93,2
+SKU-02415,Electronics,"Columbus, OH",21.4,3
+SKU-02416,Cleaning,"Dallas, TX",16.15,2
+SKU-02417,Cleaning,"Dallas, TX",10.24,2
+SKU-02418,Holiday Decor,"Dallas, TX",21.73,3
+SKU-02419,Cleaning,"Dallas, TX",16.49,2
+SKU-02420,Kitchen,"Memphis, TN",14.96,2
+SKU-02421,Cleaning,"Columbus, OH",15.0,2
+SKU-02422,Electronics,"Columbus, OH",33.12,1
+SKU-02423,Office Supplies,"Reno, NV",30.75,3
+SKU-02424,Electronics,"Memphis, TN",57.82,2
+SKU-02425,Holiday Decor,"Memphis, TN",15.66,1
+SKU-02426,Office Supplies,"Columbus, OH",7.47,4
+SKU-02427,Electronics,"Dallas, TX",22.52,1
+SKU-02428,Outdoor & Garden,"Columbus, OH",5.33,3
+SKU-02429,Heating & Cooling,"Columbus, OH",9.52,2
+SKU-02430,Outdoor & Garden,"Dallas, TX",45.29,4
+SKU-02431,Kitchen,"Memphis, TN",71.93,3
+SKU-02432,Heating & Cooling,"Dallas, TX",28.96,1
+SKU-02433,Heating & Cooling,"Memphis, TN",22.69,4
+SKU-02434,Outdoor & Garden,"Dallas, TX",15.33,2
+SKU-02435,Cleaning,"Dallas, TX",21.7,1
+SKU-02436,Holiday Decor,"Dallas, TX",20.5,1
+SKU-02437,Electronics,"Reno, NV",25.47,2
+SKU-02438,Electronics,"Dallas, TX",10.53,3
+SKU-02439,Holiday Decor,"Reno, NV",23.27,2
+SKU-02440,Holiday Decor,"Columbus, OH",6.5,2
+SKU-02441,Electronics,"Columbus, OH",5.55,1
+SKU-02442,Holiday Decor,"Dallas, TX",48.6,4
+SKU-02443,Kitchen,"Reno, NV",216.63,2
+SKU-02444,Cleaning,"Columbus, OH",23.13,2
+SKU-02445,Electronics,"Reno, NV",20.68,3
+SKU-02446,Cleaning,"Dallas, TX",58.85,2
+SKU-02447,Kitchen,"Memphis, TN",6.87,2
+SKU-02448,Holiday Decor,"Reno, NV",5.68,2
+SKU-02449,Heating & Cooling,"Memphis, TN",35.49,2
+SKU-02450,Office Supplies,"Reno, NV",62.01,2
+SKU-02451,Electronics,"Reno, NV",31.95,4
+SKU-02452,Office Supplies,"Columbus, OH",17.07,2
+SKU-02453,Holiday Decor,"Dallas, TX",82.63,2
+SKU-02454,Cleaning,"Dallas, TX",13.26,2
+SKU-02455,Heating & Cooling,"Columbus, OH",17.99,2
+SKU-02456,Outdoor & Garden,"Columbus, OH",13.94,2
+SKU-02457,Holiday Decor,"Memphis, TN",7.69,4
+SKU-02458,Cleaning,"Reno, NV",16.76,1
+SKU-02459,Cleaning,"Reno, NV",18.09,2
+SKU-02460,Outdoor & Garden,"Dallas, TX",18.23,3
+SKU-02461,Outdoor & Garden,"Reno, NV",31.5,2
+SKU-02462,Kitchen,"Columbus, OH",12.47,4
+SKU-02463,Cleaning,"Memphis, TN",55.16,2
+SKU-02464,Electronics,"Memphis, TN",15.6,1
+SKU-02465,Holiday Decor,"Dallas, TX",8.59,2
+SKU-02466,Heating & Cooling,"Dallas, TX",8.16,3
+SKU-02467,Heating & Cooling,"Reno, NV",14.31,4
+SKU-02468,Cleaning,"Dallas, TX",16.93,4
+SKU-02469,Kitchen,"Columbus, OH",27.63,3
+SKU-02470,Holiday Decor,"Dallas, TX",22.09,2
+SKU-02471,Office Supplies,"Reno, NV",48.23,2
+SKU-02472,Heating & Cooling,"Memphis, TN",13.71,1
+SKU-02473,Office Supplies,"Dallas, TX",34.07,2
+SKU-02474,Office Supplies,"Memphis, TN",21.58,2
+SKU-02475,Heating & Cooling,"Reno, NV",33.35,1
+SKU-02476,Heating & Cooling,"Memphis, TN",11.26,2
+SKU-02477,Cleaning,"Memphis, TN",40.28,4
+SKU-02478,Office Supplies,"Memphis, TN",8.95,2
+SKU-02479,Outdoor & Garden,"Memphis, TN",116.47,1
+SKU-02480,Kitchen,"Memphis, TN",5.81,1
+SKU-02481,Office Supplies,"Columbus, OH",13.81,3
+SKU-02482,Cleaning,"Reno, NV",18.78,1
+SKU-02483,Heating & Cooling,"Columbus, OH",67.05,2
+SKU-02484,Cleaning,"Memphis, TN",79.99,4
+SKU-02485,Electronics,"Memphis, TN",9.07,3
+SKU-02486,Electronics,"Dallas, TX",52.47,3
+SKU-02487,Heating & Cooling,"Dallas, TX",6.41,4
+SKU-02488,Office Supplies,"Reno, NV",85.77,2
+SKU-02489,Holiday Decor,"Dallas, TX",13.66,2
+SKU-02490,Electronics,"Dallas, TX",31.55,3
+SKU-02491,Electronics,"Columbus, OH",24.22,3
+SKU-02492,Electronics,"Reno, NV",10.17,2
+SKU-02493,Electronics,"Memphis, TN",21.22,2
+SKU-02494,Office Supplies,"Dallas, TX",28.1,2
+SKU-02495,Outdoor & Garden,"Reno, NV",7.92,3
+SKU-02496,Outdoor & Garden,"Reno, NV",27.61,4
+SKU-02497,Heating & Cooling,"Dallas, TX",17.95,1
+SKU-02498,Holiday Decor,"Dallas, TX",10.88,4
+SKU-02499,Office Supplies,"Dallas, TX",46.57,1
+SKU-02500,Cleaning,"Columbus, OH",11.47,1

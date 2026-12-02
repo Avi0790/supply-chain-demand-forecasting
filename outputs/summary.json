@@ -1,0 +1,14 @@
+{
+  "skus": 2500,
+  "holdout_weeks": 12,
+  "mape_ma4_pct": 54.9,
+  "mape_prophet_pct": 41.5,
+  "mape_relative_reduction_pct": 24.4,
+  "wape_ma4_pct": 42.0,
+  "wape_prophet_pct": 32.3,
+  "skus_where_prophet_wins_pct": 62.8,
+  "stockout_rate_ma4_pct": 18.5,
+  "stockout_rate_prophet_pct": 15.5,
+  "safety_stock_value_ma4_usd": 9209621.0,
+  "safety_stock_value_prophet_usd": 6993100.0
+}
