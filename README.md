@@ -39,6 +39,17 @@ stock and reorder points in an Excel planning workbook.
 ![MAPE by category](outputs/figures/mape_by_category.png)
 ![Example SKU](outputs/figures/example_sku_forecast.png)
 
+## What I'd recommend
+
+1. **Use Prophet for seasonal categories and keep the moving average for flat ones.** Prophet cut forecast error
+   in half for Outdoor & Garden and Heating & Cooling, but did no better than a moving average for Cleaning, Kitchen
+   and Electronics. The workbook already picks the better model per category.
+2. **Start with A-class items.** They hold 80% of inventory value, and error dropped from 52.2% to 38.4% MAPE on them.
+3. **Recalculate safety stock from the new forecast.** Lower error means less buffer is needed: about $2.2M less
+   safety stock ($9.21M to $6.99M) while stockouts also fell from 18.5% to 15.5% of lead-time windows.
+4. **Re-run the backtest every quarter.** 41.5% MAPE is still high, so check which items keep missing and look at
+   adding promotions and price changes as inputs.
+
 ## Excel planning workbook
 
 `outputs/demand_forecast_planning.xlsx`
