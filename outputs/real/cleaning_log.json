@@ -1,0 +1,16 @@
+{
+  "raw_rows": 1067371,
+  "removed_cancellations": 19494,
+  "removed_non_positive_quantity": 3457,
+  "removed_zero_price": 2750,
+  "removed_non_product_codes": 4793,
+  "removed_exact_duplicates": 33663,
+  "clean_rows": 1003214,
+  "weeks": 104,
+  "first_week": "2009-12-07",
+  "last_week": "2011-11-28",
+  "products_with_sales": 4843,
+  "products_meeting_80pct_active": 683,
+  "products_selected": 500,
+  "selected_share_of_train_revenue_pct": 52.5
+}

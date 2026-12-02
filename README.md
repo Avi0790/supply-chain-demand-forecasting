@@ -8,7 +8,8 @@ stock and reorder points in an Excel planning workbook.
 
 > **Data note:** the dataset is synthetic. `src/generate_data.py` simulates 152 weeks (Jan 2024 – Nov 2026) of demand
 > per SKU with trend, category seasonality, holiday peaks, planned promotions and noise. It is seeded, so every number
-> below can be reproduced.
+> below can be reproduced. To test the method on real sales, the same comparison is also run on the public
+> **Online Retail II** dataset; see [Real-data check](#real-data-check-online-retail-ii).
 
 ## Method
 
@@ -39,16 +40,54 @@ stock and reorder points in an Excel planning workbook.
 ![MAPE by category](outputs/figures/mape_by_category.png)
 ![Example SKU](outputs/figures/example_sku_forecast.png)
 
+## Real-data check (Online Retail II)
+
+Synthetic data is built to have clean seasonality, so I reran the comparison on real transactions:
+the [Online Retail II](https://archive.ics.uci.edu/dataset/502/online+retail+ii) dataset (UCI, CC BY 4.0),
+which covers about 1.07M invoice lines from a UK online gift wholesaler, Dec 2009 – Dec 2011.
+
+**Cleaning** (`src/real_data/prepare_retail.py`, counts in `outputs/real/cleaning_log.json`): removed 19,494
+cancellations, 3,457 non-positive quantities, 2,750 zero-price lines, 4,793 non-product codes (postage, fees, manual
+adjustments) and 33,663 exact duplicates, leaving 1.0M lines. I rolled sales up to weekly units and kept the 500
+highest-revenue products that sold in at least 80% of training weeks (52.5% of training revenue). Products were chosen
+using training weeks only.
+
+**Backtest** (`src/real_data/backtest_retail.py`): train on 92 weeks, forecast the last 12 full weeks
+(12 Sep – 28 Nov 2011, the run-up to Christmas). Large one-off wholesale orders are capped in training data only.
+
+| WAPE, 12-week holdout | 4-week moving avg | Same week last year | Prophet |
+|---|---|---|---|
+| Per product (500 products) | **63.5%** | 91.6% | 70.5% |
+| Total weekly units (all 500 summed) | 23.4% | 32.0% | **19.6%** |
+| Bias on total (forecast vs actual) | -23.4% | +32.0% | +11.4% |
+
+What the real data shows, and how it differs from the synthetic result:
+
+- **For each product on its own, the simple moving average was more accurate.** Weekly sales per product are lumpy
+  (a few large trade orders), and Prophet chases that noise. The moving average was the best of the three models for
+  69.5% of products.
+- **For total demand, Prophet was more accurate.** It picked up the pre-Christmas ramp. The moving average stayed
+  flat and under-forecast the holdout by 23%.
+- **Forecasting the total first and then splitting it across products** by recent share gave 77% per-product WAPE,
+  worse than both, so I did not use it.
+- **Limitations:** there are only 92 training weeks, so Prophet sees fewer than two Christmas seasons, and there are no
+  promotion or price-change inputs.
+
+![Real data holdout](outputs/real/figures/retail_holdout_total.png)
+![Real data error by model](outputs/real/figures/retail_wape_by_model.png)
+
 ## What I'd recommend
 
-1. **Use Prophet for seasonal categories and keep the moving average for flat ones.** Prophet cut forecast error
-   in half for Outdoor & Garden and Heating & Cooling, but did no better than a moving average for Cleaning, Kitchen
-   and Electronics. The workbook already picks the better model per category.
+1. **Use Prophet where it earns its place, not everywhere.** In the synthetic data it cut error in half for strongly
+   seasonal categories (Outdoor & Garden, Heating & Cooling) but not for flat ones. On the real retail data it was
+   better for total demand but worse product by product. So use Prophet for category and total-level planning
+   (purchasing budgets, warehouse and staffing capacity), keep the moving average for item-level reorders, and let the
+   backtest pick per category. The workbook already does that per category.
 2. **Start with A-class items.** They hold 80% of inventory value, and error dropped from 52.2% to 38.4% MAPE on them.
 3. **Recalculate safety stock from the new forecast.** Lower error means less buffer is needed: about $2.2M less
    safety stock ($9.21M to $6.99M) while stockouts also fell from 18.5% to 15.5% of lead-time windows.
-4. **Re-run the backtest every quarter.** 41.5% MAPE is still high, so check which items keep missing and look at
-   adding promotions and price changes as inputs.
+4. **Re-run the backtest every quarter.** Error is still high (41.5% MAPE on synthetic data, 63.5% WAPE per product
+   on real data). Check which items keep missing, and add promotions and price changes as inputs.
 
 ## Excel planning workbook
 
@@ -67,7 +106,10 @@ src/
   generate_data.py   synthetic demand generator (seeded)
   forecast.py        Prophet vs moving-average backtest, safety stock, stockout check
   build_outputs.py   charts + Excel workbook
+  real_data/         Online Retail II cleaning + backtest
+data/real/       retail_weekly.csv.gz (cleaned weekly units, 500 real products)
 outputs/         forecasts, accuracy tables, summary.json, workbook, figures
+outputs/real/    real-data backtest results and figures
 ```
 
 ## Run it
@@ -76,4 +118,8 @@ outputs/         forecasts, accuracy tables, summary.json, workbook, figures
 pip install -r requirements.txt
 python src/forecast.py
 python src/build_outputs.py
+
+# Real-data check (download online_retail_II.csv from the UCI link above first)
+python src/real_data/prepare_retail.py path/to/online_retail_II.csv   # optional: cleaned data is committed
+python src/real_data/backtest_retail.py
 ```

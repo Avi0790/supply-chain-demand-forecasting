@@ -1,0 +1,23 @@
+{
+  "products": 500,
+  "holdout_weeks": 12,
+  "holdout_units": 598023,
+  "products_with_no_holdout_sales": 8,
+  "mape_ma4_pct": 75.8,
+  "wape_ma4_pct": 63.5,
+  "bias_ma4_pct": -23.4,
+  "best_model_share_ma4_pct": 69.5,
+  "mape_snaive_pct": 195.4,
+  "wape_snaive_pct": 91.6,
+  "bias_snaive_pct": 32.0,
+  "best_model_share_snaive_pct": 5.5,
+  "mape_prophet_pct": 118.0,
+  "wape_prophet_pct": 70.5,
+  "bias_prophet_pct": 11.4,
+  "best_model_share_prophet_pct": 25.0,
+  "total_level_wape_ma4_pct": 23.4,
+  "total_level_wape_snaive_pct": 32.0,
+  "total_level_wape_prophet_pct": 19.6,
+  "prophet_vs_ma4_wape_reduction_pct": -11.0,
+  "note": "mape_* is the median per-product MAPE over weeks with sales; wape_* is product-level error pooled over all products; total_level_wape_* is error on the 500-product weekly total."
+}
