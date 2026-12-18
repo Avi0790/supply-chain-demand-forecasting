@@ -1,0 +1,31 @@
+{
+  "target_stockout_rate_pct": 5.0,
+  "validation_weeks": [
+    "2026-06-09",
+    "2026-09-01"
+  ],
+  "assumed_multiplier": {
+    "ma4": {
+      "multiplier": 1.65,
+      "stockout_rate_pct": 18.5,
+      "safety_stock_value_usd": 9209621
+    },
+    "prophet": {
+      "multiplier": 1.65,
+      "stockout_rate_pct": 15.5,
+      "safety_stock_value_usd": 6993100
+    }
+  },
+  "measured_multiplier": {
+    "ma4": {
+      "multiplier": 2.77,
+      "stockout_rate_pct": 8.3,
+      "safety_stock_value_usd": 15468821
+    },
+    "prophet": {
+      "multiplier": 2.7,
+      "stockout_rate_pct": 6.7,
+      "safety_stock_value_usd": 11462584
+    }
+  }
+}
