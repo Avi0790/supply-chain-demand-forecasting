@@ -1,5 +1,7 @@
 # Supply Chain Inventory & Demand Forecasting Model
 
+![tests](https://github.com/Avi0790/supply-chain-demand-forecasting/actions/workflows/tests.yml/badge.svg)
+
 **Tools:** Python (Prophet, pandas) · SQL (DuckDB) · Excel
 
 A distributor stocks 2,500 SKUs across four warehouses and plans replenishment from a 4-week moving average.
@@ -21,6 +23,8 @@ stock and reorder points in an Excel planning workbook.
      2,500 models fit in parallel (~90 seconds on 2 cores).
 3. **Inventory**: safety stock = 1.65 × forecast error SD × √lead time (95% service level).
    Stockout = lead-time demand exceeding forecast + safety stock.
+4. **Safety stock check** (`src/calibrate_safety_stock.py`): measure the multiplier on 12 earlier weeks instead of
+   assuming 1.65, then score it once on the holdout.
 
 ## Results (12-week holdout, 2,500 SKUs)
 
@@ -30,6 +34,23 @@ stock and reorder points in an Excel planning workbook.
 | WAPE | 42.0% | **32.3%** |
 | Stockout rate (lead-time windows) | 18.5% | **15.5%** |
 | Safety stock value | $9.21M | **$6.99M** |
+
+### The 1.65 formula misses its own target
+
+A 95% service level should mean about 5% stockouts, and neither method gets close with 1.65 (18.5% and 15.5% above).
+The formula assumes errors on new weeks are no bigger than errors on weeks the model was fitted to, and they are.
+So I measured the multiplier on the 12 weeks before the holdout and tested it on the holdout:
+
+| Same 95% target | 4-week moving avg | Prophet |
+|---|---|---|
+| Measured multiplier (instead of 1.65) | 2.77 | 2.70 |
+| Stockout rate on the holdout | 8.3% | **6.7%** |
+| Safety stock value | $15.47M | **$11.46M** |
+
+It still falls a little short of 5%. One likely reason is that the validation weeks are in summer and the holdout runs
+into the holiday season. At the same target, Prophet needs about $4.0M less safety stock than the moving average and has fewer stockouts.
+
+### Accuracy by category
 
 - Prophet was more accurate on 62.8% of SKUs, with the biggest gains on strongly seasonal categories:
   Outdoor & Garden (97% → 45% MAPE) and Heating & Cooling (83% → 42%).
@@ -84,8 +105,9 @@ What the real data shows, and how it differs from the synthetic result:
    (purchasing budgets, warehouse and staffing capacity), keep the moving average for item-level reorders, and let the
    backtest pick per category. The workbook already does that per category.
 2. **Start with A-class items.** They hold 80% of inventory value, and error dropped from 52.2% to 38.4% MAPE on them.
-3. **Recalculate safety stock from the new forecast.** Lower error means less buffer is needed: about $2.2M less
-   safety stock ($9.21M to $6.99M) while stockouts also fell from 18.5% to 15.5% of lead-time windows.
+3. **Set safety stock from measured errors, not the textbook 1.65.** With 1.65, stock looks cheap ($6.99M) but 15.5% of
+   lead-time windows run out. The measured multiplier costs $11.46M and cuts that to 6.7%. Use it before quoting any
+   saving; the fair comparison is $4.0M less than the moving average at the same target.
 4. **Re-run the backtest every quarter.** Error is still high (41.5% MAPE on synthetic data, 63.5% WAPE per product
    on real data). Check which items keep missing, and add promotions and price changes as inputs.
 
@@ -118,6 +140,9 @@ outputs/real/    real-data backtest results and figures
 pip install -r requirements.txt
 python src/forecast.py
 python src/build_outputs.py
+python src/calibrate_safety_stock.py
+
+pip install -r requirements-dev.txt && python -m pytest
 
 # Real-data check (download online_retail_II.csv from the UCI link above first)
 python src/real_data/prepare_retail.py path/to/online_retail_II.csv   # optional: cleaned data is committed
